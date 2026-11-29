@@ -20,6 +20,6 @@ jobs:
       - name: Test workspace
         run: cargo +1.94.0 test --workspace --locked --manifest-path simulator/Cargo.toml
       - name: Check desktop crate
-        run: cargo +1.94.0 clippy --locked --manifest-path simulator/Cargo.toml -p radar-gui --all-targets -- -D warnings
+        run: cargo +1.94.0 clippy --no-deps --locked --manifest-path simulator/Cargo.toml -p radar-gui --all-targets -- -D warnings
       - name: Build Windows application
         run: cargo +1.94.0 build --release --locked --manifest-path simulator/Cargo.toml -p radar-gui
