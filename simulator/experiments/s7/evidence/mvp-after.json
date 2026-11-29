@@ -1,0 +1,2573 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.1.0",
+  "batch_id": "mvp-v1",
+  "runs": [
+    {
+      "run_index": 0,
+      "scenario_id": "clean-single",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 100.0,
+              "radial_velocity_m_s": 0.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499997819066277,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 719,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 100,
+            "doppler_row": 32,
+            "signed_doppler_bin": 0,
+            "range_m": 99.93081933333333,
+            "radial_velocity_m_s": 0.0,
+            "power": 0.3006352048332741,
+            "threshold": 7.595075551835957e-7,
+            "cfar_threshold": 7.595075551835957e-7,
+            "training_noise_power": 6.336794607505751e-8
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.06918066666666789,
+              "geometric_range_error_m": -0.06918066666666789,
+              "velocity_error_m_s": 0.0
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.06918066666666789,
+          "mean_absolute_geometric_range_error_m": 0.06918066666666789,
+          "mean_absolute_velocity_error_m_s": 0.0
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 1,
+      "scenario_id": "separated",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 100.0,
+              "radial_velocity_m_s": 10.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.3
+            },
+            {
+              "range_m": 347.2,
+              "radial_velocity_m_s": -13.4,
+              "amplitude": 0.35,
+              "reflection_phase_rad": 1.1
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.8999918933916385,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 57,
+        "detection_count": 2,
+        "detections": [
+          {
+            "range_bin": 100,
+            "doppler_row": 43,
+            "signed_doppler_bin": 11,
+            "range_m": 99.93081933333333,
+            "radial_velocity_m_s": 9.708304987046631,
+            "power": 0.25126207106308796,
+            "threshold": 0.00002077770865271455,
+            "cfar_threshold": 0.00002077770865271455,
+            "training_noise_power": 1.7335452590069363e-6
+          },
+          {
+            "range_bin": 347,
+            "doppler_row": 17,
+            "signed_doppler_bin": -15,
+            "range_m": 346.7599430866667,
+            "radial_velocity_m_s": -13.238597709609044,
+            "power": 0.10576740237563942,
+            "threshold": 6.853344515769232e-6,
+            "cfar_threshold": 6.853344515769232e-6,
+            "training_noise_power": 5.717946618767693e-7
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.18503732018116636,
+              "geometric_range_error_m": -0.1046306666666652,
+              "velocity_error_m_s": -0.29169501295336886
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": -0.28484212582554846,
+              "geometric_range_error_m": -0.3925539133333018,
+              "velocity_error_m_s": 0.16140229039095644
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.23493972300335741,
+          "mean_absolute_geometric_range_error_m": 0.2485922899999835,
+          "mean_absolute_velocity_error_m_s": 0.22654865167216265
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 2,
+      "scenario_id": "same-range",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 200.3,
+              "radial_velocity_m_s": -12.0,
+              "amplitude": 0.45,
+              "reflection_phase_rad": 0.2
+            },
+            {
+              "range_m": 200.3,
+              "radial_velocity_m_s": 14.2,
+              "amplitude": 0.35,
+              "reflection_phase_rad": 0.8
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.7999906342918933,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 110,
+        "detection_count": 2,
+        "detections": [
+          {
+            "range_bin": 200,
+            "doppler_row": 18,
+            "signed_doppler_bin": -14,
+            "range_m": 199.86163866666666,
+            "radial_velocity_m_s": -12.35602452896844,
+            "power": 0.1454112615505594,
+            "threshold": 0.000023269905543736357,
+            "cfar_threshold": 0.000023269905543736357,
+            "training_noise_power": 1.941476565444725e-6
+          },
+          {
+            "range_bin": 201,
+            "doppler_row": 48,
+            "signed_doppler_bin": 16,
+            "range_m": 200.86094685999998,
+            "radial_velocity_m_s": 14.121170890249646,
+            "power": 0.09878866599081165,
+            "threshold": 8.980334478736065e-6,
+            "cfar_threshold": 8.980334478736065e-6,
+            "training_noise_power": 7.492556816593701e-7
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.29934537700370356,
+              "geometric_range_error_m": -0.3958213333333447,
+              "velocity_error_m_s": -0.3560245289684403
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": 0.39644466818336355,
+              "geometric_range_error_m": 0.5106078599999648,
+              "velocity_error_m_s": -0.07882910975035351
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.34789502259353355,
+          "mean_absolute_geometric_range_error_m": 0.45321459666665476,
+          "mean_absolute_velocity_error_m_s": 0.2174268193593969
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 3,
+      "scenario_id": "similar-velocity",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 120.2,
+              "radial_velocity_m_s": 8.0,
+              "amplitude": 0.5,
+              "reflection_phase_rad": 0.4
+            },
+            {
+              "range_m": 450.4,
+              "radial_velocity_m_s": 8.2,
+              "amplitude": 0.3,
+              "reflection_phase_rad": 1.2
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.7999967902973408,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 173,
+        "detection_count": 2,
+        "detections": [
+          {
+            "range_bin": 120,
+            "doppler_row": 41,
+            "signed_doppler_bin": 9,
+            "range_m": 119.9169832,
+            "radial_velocity_m_s": 7.943158625765426,
+            "power": 0.20688159727148067,
+            "threshold": 0.000016464725220697582,
+            "cfar_threshold": 0.000016464725220697582,
+            "training_noise_power": 1.3737003836302828e-6
+          },
+          {
+            "range_bin": 451,
+            "doppler_row": 41,
+            "signed_doppler_bin": 9,
+            "range_m": 450.68799519333334,
+            "radial_velocity_m_s": 7.943158625765426,
+            "power": 0.07703267540675855,
+            "threshold": 5.326917036878056e-6,
+            "cfar_threshold": 5.326917036878056e-6,
+            "training_noise_power": 4.444403340498653e-7
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.3757005066896255,
+              "geometric_range_error_m": -0.311376800000005,
+              "velocity_error_m_s": -0.05684137423457436
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": 0.19302148922201923,
+              "geometric_range_error_m": 0.258926193333366,
+              "velocity_error_m_s": -0.25684137423457365
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.28436099795582237,
+          "mean_absolute_geometric_range_error_m": 0.2851514966666855,
+          "mean_absolute_velocity_error_m_s": 0.156841374234574
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 4,
+      "scenario_id": "unequal-amplitude",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 300.2,
+              "radial_velocity_m_s": 6.0,
+              "amplitude": 0.8,
+              "reflection_phase_rad": 0.3
+            },
+            {
+              "range_m": 312.2,
+              "radial_velocity_m_s": 6.0,
+              "amplitude": 0.12,
+              "reflection_phase_rad": 0.7
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.9199944806017388,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 160,
+        "detection_count": 2,
+        "detections": [
+          {
+            "range_bin": 300,
+            "doppler_row": 39,
+            "signed_doppler_bin": 7,
+            "range_m": 299.792458,
+            "radial_velocity_m_s": 6.17801226448422,
+            "power": 0.4501149999426854,
+            "threshold": 0.00007036907518811538,
+            "cfar_threshold": 0.00007036907518811538,
+            "training_noise_power": 5.871098623626271e-6
+          },
+          {
+            "range_bin": 312,
+            "doppler_row": 39,
+            "signed_doppler_bin": 7,
+            "range_m": 311.78415632,
+            "radial_velocity_m_s": 6.17801226448422,
+            "power": 0.010048013252271684,
+            "threshold": 1.9346343713285026e-6,
+            "cfar_threshold": 1.9346343713285026e-6,
+            "training_noise_power": 1.6141222780550583e-7
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.47704397328840287,
+              "geometric_range_error_m": -0.42881199999999353,
+              "velocity_error_m_s": 0.17801226448422014
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": -0.4853449327899284,
+              "geometric_range_error_m": -0.43711367999998174,
+              "velocity_error_m_s": 0.17801226448422014
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.48119445303916564,
+          "mean_absolute_geometric_range_error_m": 0.43296283999998764,
+          "mean_absolute_velocity_error_m_s": 0.17801226448422014
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 5,
+      "scenario_id": "noisy",
+      "noise_seed": 1592598566,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 100.0,
+              "radial_velocity_m_s": 10.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.3
+            },
+            {
+              "range_m": 347.2,
+              "radial_velocity_m_s": -13.4,
+              "amplitude": 0.35,
+              "reflection_phase_rad": 1.1
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": {
+            "standard_deviation": 0.2,
+            "seed": 1592598566
+          },
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 1,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 0.6666666666666666,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 1.58671536018675,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 19,
+        "detection_count": 3,
+        "detections": [
+          {
+            "range_bin": 100,
+            "doppler_row": 43,
+            "signed_doppler_bin": 11,
+            "range_m": 99.93081933333333,
+            "radial_velocity_m_s": 9.708304987046631,
+            "power": 0.24877291177567956,
+            "threshold": 0.00005135601450682465,
+            "cfar_threshold": 0.00005135601450682465,
+            "training_noise_power": 4.284783127814532e-6
+          },
+          {
+            "range_bin": 347,
+            "doppler_row": 17,
+            "signed_doppler_bin": -15,
+            "range_m": 346.7599430866667,
+            "radial_velocity_m_s": -13.238597709609044,
+            "power": 0.1066002333409092,
+            "threshold": 0.00002780422112820308,
+            "cfar_threshold": 0.00002780422112820308,
+            "training_noise_power": 2.3197878323738915e-6
+          },
+          {
+            "range_bin": 986,
+            "doppler_row": 63,
+            "signed_doppler_bin": 31,
+            "range_m": 985.3178786266667,
+            "radial_velocity_m_s": 27.359768599858686,
+            "power": 0.000030404333426440164,
+            "threshold": 0.00002671598114302331,
+            "cfar_threshold": 0.00002671598114302331,
+            "training_noise_power": 2.2289927741457697e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.18503732018116636,
+              "geometric_range_error_m": -0.1046306666666652,
+              "velocity_error_m_s": -0.29169501295336886
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": -0.28484212582554846,
+              "geometric_range_error_m": -0.3925539133333018,
+              "velocity_error_m_s": 0.16140229039095644
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.23493972300335741,
+          "mean_absolute_geometric_range_error_m": 0.2485922899999835,
+          "mean_absolute_velocity_error_m_s": 0.22654865167216265
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 6,
+      "scenario_id": "quantized-noisy",
+      "noise_seed": 1592598566,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 100.0,
+              "radial_velocity_m_s": 10.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.3
+            },
+            {
+              "range_m": 347.2,
+              "radial_velocity_m_s": -13.4,
+              "amplitude": 0.35,
+              "reflection_phase_rad": 1.1
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": {
+            "standard_deviation": 0.1,
+            "seed": 1592598566
+          },
+          "adc_mode": {
+            "Quantized": {
+              "bits": 10,
+              "full_scale": 2.0,
+              "step": 0.00390625
+            }
+          }
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 1,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 0.6666666666666666,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 1.2202157479108815,
+          "quantized_codes_generated": true
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 19,
+        "detection_count": 3,
+        "detections": [
+          {
+            "range_bin": 100,
+            "doppler_row": 43,
+            "signed_doppler_bin": 11,
+            "range_m": 99.93081933333333,
+            "radial_velocity_m_s": 9.708304987046631,
+            "power": 0.25000872616822434,
+            "threshold": 0.000028370780963043767,
+            "cfar_threshold": 0.000028370780963043767,
+            "training_noise_power": 2.3670575834348927e-6
+          },
+          {
+            "range_bin": 347,
+            "doppler_row": 17,
+            "signed_doppler_bin": -15,
+            "range_m": 346.7599430866667,
+            "radial_velocity_m_s": -13.238597709609044,
+            "power": 0.1061877859441813,
+            "threshold": 0.000011680676307367725,
+            "cfar_threshold": 0.000011680676307367725,
+            "training_noise_power": 9.74553131583472e-7
+          },
+          {
+            "range_bin": 986,
+            "doppler_row": 63,
+            "signed_doppler_bin": 31,
+            "range_m": 985.3178786266667,
+            "radial_velocity_m_s": 27.359768599858686,
+            "power": 7.626489487624315e-6,
+            "threshold": 6.663232894321442e-6,
+            "cfar_threshold": 6.663232894321442e-6,
+            "training_noise_power": 5.559330909234255e-7
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.18503732018116636,
+              "geometric_range_error_m": -0.1046306666666652,
+              "velocity_error_m_s": -0.29169501295336886
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": -0.28484212582554846,
+              "geometric_range_error_m": -0.3925539133333018,
+              "velocity_error_m_s": 0.16140229039095644
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.23493972300335741,
+          "mean_absolute_geometric_range_error_m": 0.2485922899999835,
+          "mean_absolute_velocity_error_m_s": 0.22654865167216265
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 7,
+      "scenario_id": "nearby",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 250.2,
+              "radial_velocity_m_s": 6.0,
+              "amplitude": 0.5,
+              "reflection_phase_rad": 0.0
+            },
+            {
+              "range_m": 254.2,
+              "radial_velocity_m_s": 6.0,
+              "amplitude": 0.4,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.8999853230798699,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 64,
+        "detection_count": 2,
+        "detections": [
+          {
+            "range_bin": 250,
+            "doppler_row": 39,
+            "signed_doppler_bin": 7,
+            "range_m": 249.82704833333332,
+            "radial_velocity_m_s": 6.17801226448422,
+            "power": 0.1842257304308055,
+            "threshold": 0.029973466186686403,
+            "cfar_threshold": 0.029973466186686403,
+            "training_noise_power": 0.0025007743188826767
+          },
+          {
+            "range_bin": 254,
+            "doppler_row": 39,
+            "signed_doppler_bin": 7,
+            "range_m": 253.82428110666666,
+            "radial_velocity_m_s": 6.17801226448422,
+            "power": 0.11548940183184477,
+            "threshold": 0.046070240490548205,
+            "cfar_threshold": 0.046070240490548205,
+            "training_noise_power": 0.003843775476814433
+          }
+        ],
+        "metrics": {
+          "true_positives": 2,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.44245664203180013,
+              "geometric_range_error_m": -0.3942216666666525,
+              "velocity_error_m_s": 0.17801226448422014
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": -0.4452236285322897,
+              "geometric_range_error_m": -0.3969888933333152,
+              "velocity_error_m_s": 0.17801226448422014
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.4438401352820449,
+          "mean_absolute_geometric_range_error_m": 0.39560527999998385,
+          "mean_absolute_velocity_error_m_s": 0.17801226448422014
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 8,
+      "scenario_id": "low-snr",
+      "noise_seed": 1592598566,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 100.0,
+              "radial_velocity_m_s": 10.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            },
+            {
+              "range_m": 347.2,
+              "radial_velocity_m_s": -13.4,
+              "amplitude": 0.0001,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": {
+            "standard_deviation": 0.2,
+            "seed": 1592598566
+          },
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 1,
+        "allowed_missed_targets": 1,
+        "minimum_precision": 0.5,
+        "minimum_recall": 0.5
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 1.4014061090983256,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 10,
+        "detection_count": 2,
+        "detections": [
+          {
+            "range_bin": 100,
+            "doppler_row": 43,
+            "signed_doppler_bin": 11,
+            "range_m": 99.93081933333333,
+            "radial_velocity_m_s": 9.708304987046631,
+            "power": 0.248031860415765,
+            "threshold": 0.00005148032575844473,
+            "cfar_threshold": 0.00005148032575844473,
+            "training_noise_power": 4.295154780651191e-6
+          },
+          {
+            "range_bin": 986,
+            "doppler_row": 63,
+            "signed_doppler_bin": 31,
+            "range_m": 985.3178786266667,
+            "radial_velocity_m_s": 27.359768599858686,
+            "power": 0.00003040433342675994,
+            "threshold": 0.00002671598114289654,
+            "cfar_threshold": 0.00002671598114289654,
+            "training_noise_power": 2.228992774135193e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 1,
+          "false_negatives": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.18503732018116636,
+              "geometric_range_error_m": -0.1046306666666652,
+              "velocity_error_m_s": -0.29169501295336886
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.18503732018116636,
+          "mean_absolute_geometric_range_error_m": 0.1046306666666652,
+          "mean_absolute_velocity_error_m_s": 0.29169501295336886
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 9,
+      "scenario_id": "noise-only",
+      "noise_seed": 1592598566,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": []
+        },
+        "acquisition": {
+          "noise": {
+            "standard_deviation": 0.2,
+            "seed": 1592598566
+          },
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": null,
+        "max_absolute_velocity_error_m_s": null,
+        "allowed_false_positives": 1,
+        "allowed_missed_targets": 0,
+        "minimum_precision": null,
+        "minimum_recall": null
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.9764582592206067,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 1,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 986,
+            "doppler_row": 63,
+            "signed_doppler_bin": 31,
+            "range_m": 985.3178786266667,
+            "radial_velocity_m_s": 27.359768599858686,
+            "power": 0.000030404333426574208,
+            "threshold": 0.000026715981142859294,
+            "cfar_threshold": 0.000026715981142859294,
+            "training_noise_power": 2.2289927741320855e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": null,
+          "matches": [],
+          "mean_absolute_apparent_range_error_m": null,
+          "mean_absolute_geometric_range_error_m": null,
+          "mean_absolute_velocity_error_m_s": null
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 10,
+      "scenario_id": "stationary-10m",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 10.0,
+              "radial_velocity_m_s": 0.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499998304533424,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 728,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 10,
+            "doppler_row": 32,
+            "signed_doppler_bin": 0,
+            "range_m": 9.993081933333333,
+            "radial_velocity_m_s": 0.0,
+            "power": 0.30248091799715066,
+            "threshold": 7.653875119105146e-9,
+            "cfar_threshold": 7.653875119105146e-9,
+            "training_noise_power": 6.385852813477777e-10
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.0069180666666674995,
+              "geometric_range_error_m": -0.0069180666666674995,
+              "velocity_error_m_s": 0.0
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.0069180666666674995,
+          "mean_absolute_geometric_range_error_m": 0.0069180666666674995,
+          "mean_absolute_velocity_error_m_s": 0.0
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 11,
+      "scenario_id": "stationary-1000m",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 1000.0,
+              "radial_velocity_m_s": 0.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499999998248613,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 602,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 1001,
+            "doppler_row": 32,
+            "signed_doppler_bin": 0,
+            "range_m": 1000.3075015266667,
+            "radial_velocity_m_s": 0.0,
+            "power": 0.2675209713403116,
+            "threshold": 0.000013716688420510183,
+            "cfar_threshold": 0.000013716688420510183,
+            "training_noise_power": 1.1444236021446077e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": 0.30750152666666963,
+              "geometric_range_error_m": 0.30750152666666963,
+              "velocity_error_m_s": 0.0
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.30750152666666963,
+          "mean_absolute_geometric_range_error_m": 0.30750152666666963,
+          "mean_absolute_velocity_error_m_s": 0.0
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 12,
+      "scenario_id": "positive-velocity",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 347.2,
+              "radial_velocity_m_s": 13.4,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499999997469237,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 67,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 348,
+            "doppler_row": 47,
+            "signed_doppler_bin": 15,
+            "range_m": 347.75925128,
+            "radial_velocity_m_s": 13.238597709609044,
+            "power": 0.2345065256989364,
+            "threshold": 0.00002653490711776417,
+            "cfar_threshold": 0.00002653490711776417,
+            "training_noise_power": 2.2138852363867268e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": 0.4040365148579781,
+              "geometric_range_error_m": 0.5117482800000062,
+              "velocity_error_m_s": -0.16140229039095644
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.4040365148579781,
+          "mean_absolute_geometric_range_error_m": 0.5117482800000062,
+          "mean_absolute_velocity_error_m_s": 0.16140229039095644
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 13,
+      "scenario_id": "negative-velocity",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 347.2,
+              "radial_velocity_m_s": -13.4,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499999998434654,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 65,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 347,
+            "doppler_row": 17,
+            "signed_doppler_bin": -15,
+            "range_m": 346.7599430866667,
+            "radial_velocity_m_s": -13.238597709609044,
+            "power": 0.2611807283049209,
+            "threshold": 0.000016923565034009097,
+            "cfar_threshold": 0.000016923565034009097,
+            "training_noise_power": 1.4119827369111335e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.28484212582554846,
+              "geometric_range_error_m": -0.3925539133333018,
+              "velocity_error_m_s": 0.16140229039095644
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.28484212582554846,
+          "mean_absolute_geometric_range_error_m": 0.3925539133333018,
+          "mean_absolute_velocity_error_m_s": 0.16140229039095644
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 14,
+      "scenario_id": "positive-envelope",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 500.0,
+              "radial_velocity_m_s": 25.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499999999119657,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 68,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 501,
+            "doppler_row": 60,
+            "signed_doppler_bin": 28,
+            "range_m": 500.65340485999997,
+            "radial_velocity_m_s": 24.71204905793688,
+            "power": 0.2236711146927879,
+            "threshold": 0.00003257999076049615,
+            "cfar_threshold": 0.00003257999076049615,
+            "training_noise_power": 2.7182443196867654e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": 0.36386331878827605,
+              "geometric_range_error_m": 0.5647798599999874,
+              "velocity_error_m_s": -0.28795094206311944
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.36386331878827605,
+          "mean_absolute_geometric_range_error_m": 0.5647798599999874,
+          "mean_absolute_velocity_error_m_s": 0.28795094206311944
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    {
+      "run_index": 15,
+      "scenario_id": "negative-envelope",
+      "noise_seed": null,
+      "status": "completed",
+      "effective_request": {
+        "radar": {
+          "waveform": {
+            "carrier_hz": 24125000000.0,
+            "bandwidth_hz": 150000000.0,
+            "ramp_duration_s": 0.00005,
+            "turnaround_s": 5e-6,
+            "same_slope_pri_s": 0.00011,
+            "same_slope_chirps": 64,
+            "frame_rate_hz": 10.0
+          },
+          "acquisition": {
+            "sample_rate_hz": 50000000.0,
+            "samples_per_ramp": 2500,
+            "valid_range": null
+          },
+          "requirements": {
+            "min_range_m": 10.0,
+            "max_range_m": 1000.0,
+            "max_abs_velocity_m_s": 25.0,
+            "nominal_range_resolution_m": 1.0,
+            "nominal_velocity_resolution_m_s": 1.0
+          },
+          "finite_triangular": false
+        },
+        "scene": {
+          "targets": [
+            {
+              "range_m": 500.0,
+              "radial_velocity_m_s": -25.0,
+              "amplitude": 0.55,
+              "reflection_phase_rad": 0.0
+            }
+          ]
+        },
+        "acquisition": {
+          "noise": null,
+          "adc_mode": "IdealFloat"
+        },
+        "direction": "Up",
+        "range_window": "PeriodicHann",
+        "doppler_window": "PeriodicHann",
+        "detector": {
+          "cfar": {
+            "training_range": 4,
+            "training_doppler": 4,
+            "guard_range": 2,
+            "guard_doppler": 2,
+            "pfa": 0.00001
+          },
+          "suppression": {
+            "range_radius": 2,
+            "doppler_radius": 2
+          },
+          "minimum_power": 1e-12
+        },
+        "ground_truth": {
+          "source": "scene"
+        },
+        "association_gates": {
+          "range_m": 0.9993081933333333,
+          "velocity_m_s": 0.8825731806406029
+        },
+        "outputs": {
+          "retain_adc_samples": false,
+          "retain_range_ffts": false
+        }
+      },
+      "criteria": {
+        "max_absolute_range_error_m": 0.9993081933333333,
+        "max_absolute_velocity_error_m_s": 0.8825731806406029,
+        "allowed_false_positives": 0,
+        "allowed_missed_targets": 0,
+        "minimum_precision": 1.0,
+        "minimum_recall": 1.0
+      },
+      "summary": {
+        "adc": {
+          "raw_samples_per_ramp": 2500,
+          "valid_samples_per_ramp": 2500,
+          "valid_start_index": 0,
+          "valid_end_exclusive": 2500,
+          "first_valid_fast_time_s": 0.0,
+          "physical_ramps_per_frame": 128,
+          "real_channels": 1,
+          "same_slope_chirps": 64,
+          "samples_per_chirp": 2500,
+          "total_samples": 160000,
+          "sample_rate_hz": 50000000.0,
+          "same_slope_pri_s": 0.00011,
+          "clipped_samples": 0,
+          "peak_input_magnitude": 0.5499999999972338,
+          "quantized_codes_generated": false
+        },
+        "range_doppler_dimensions": [
+          64,
+          1251
+        ],
+        "cfar_evaluated_cells": 79168,
+        "cfar_training_cells": 144,
+        "cfar_threshold_multiplier": 11.985674181138535,
+        "raw_cfar_hits": 78,
+        "detection_count": 1,
+        "detections": [
+          {
+            "range_bin": 500,
+            "doppler_row": 4,
+            "signed_doppler_bin": -28,
+            "range_m": 499.65409666666665,
+            "radial_velocity_m_s": -24.71204905793688,
+            "power": 0.2646428413689097,
+            "threshold": 0.000014887844904015714,
+            "cfar_threshold": 0.000014887844904015714,
+            "training_noise_power": 1.2421366273617073e-6
+          }
+        ],
+        "metrics": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "matches": [
+            {
+              "truth_index": 0,
+              "detection_index": 0,
+              "apparent_range_error_m": -0.05636171428312764,
+              "geometric_range_error_m": -0.2572783333333746,
+              "velocity_error_m_s": 0.28795094206311944
+            }
+          ],
+          "mean_absolute_apparent_range_error_m": 0.05636171428312764,
+          "mean_absolute_geometric_range_error_m": 0.2572783333333746,
+          "mean_absolute_velocity_error_m_s": 0.28795094206311944
+        }
+      },
+      "validation": {
+        "passed": true,
+        "failures": []
+      }
+    }
+  ],
+  "aggregate": {
+    "run_count": 16,
+    "completed_runs": 16,
+    "execution_failed_runs": 0,
+    "metric_runs": 16,
+    "passed_runs": 16,
+    "failed_runs": 0,
+    "true_positives": 22,
+    "false_positives": 4,
+    "false_negatives": 1,
+    "precision": 0.8461538461538461,
+    "recall": 0.9565217391304348,
+    "matched_error_count": 22,
+    "mean_absolute_range_error_m": 0.28190730953169907,
+    "max_absolute_range_error_m": 0.4853449327899284,
+    "mean_absolute_geometric_range_error_m": 0.3109097036363575,
+    "max_absolute_geometric_range_error_m": 0.5647798599999874,
+    "mean_absolute_velocity_error_m_s": 0.18228540150087813,
+    "max_absolute_velocity_error_m_s": 0.3560245289684403
+  }
+}

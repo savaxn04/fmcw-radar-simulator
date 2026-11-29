@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version."
+type: software
+title: "FMCW Radar Simulator"
+authors:
+  - family-names: "Savchenko"
+    given-names: "Dmytro"
+version: 0.1.0
+date-released: 2026-11-29
+url: "https://github.com/savaxn04/fmcw-radar-simulator/releases/tag/v0.1.0"
+repository-code: "https://github.com/savaxn04/fmcw-radar-simulator"
+keywords:
+  - FMCW
+  - radar
+  - simulation
+  - Rust

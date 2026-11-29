@@ -1,0 +1,131 @@
+{
+  "baseline": "one 64-chirp CPI, already coherently Doppler processed",
+  "errors": "uncompensated apparent range at VALID Hann centroid; geometric error also exported; misses are null, never zero",
+  "experiment_request": {
+    "acquisition": {
+      "adc_mode": "IdealFloat",
+      "noise": null
+    },
+    "association_gates": {
+      "range_m": 0.9959882325581395,
+      "velocity_m_s": 0.8825731806406029
+    },
+    "detector": {
+      "cfar": {
+        "guard_doppler": 2,
+        "guard_range": 2,
+        "pfa": 0.00001,
+        "training_doppler": 4,
+        "training_range": 4
+      },
+      "minimum_power": 0.0,
+      "suppression": {
+        "doppler_radius": 2,
+        "range_radius": 2
+      }
+    },
+    "direction": "Up",
+    "doppler_window": "PeriodicHann",
+    "ground_truth": {
+      "source": "scene"
+    },
+    "outputs": {
+      "retain_adc_samples": false,
+      "retain_range_ffts": false
+    },
+    "radar": {
+      "acquisition": {
+        "sample_rate_hz": 50000000.0,
+        "samples_per_ramp": 2500,
+        "valid_range": [
+          340,
+          2490
+        ]
+      },
+      "finite_triangular": true,
+      "requirements": {
+        "max_abs_velocity_m_s": 25.0,
+        "max_range_m": 1000.0,
+        "min_range_m": 10.0,
+        "nominal_range_resolution_m": 1.0,
+        "nominal_velocity_resolution_m_s": 1.0
+      },
+      "waveform": {
+        "bandwidth_hz": 175000000.0,
+        "carrier_hz": 24125000000.0,
+        "frame_rate_hz": 10.0,
+        "ramp_duration_s": 0.00005,
+        "same_slope_chirps": 64,
+        "same_slope_pri_s": 0.00011,
+        "turnaround_s": 5e-6
+      }
+    },
+    "range_window": "PeriodicHann",
+    "scene": {
+      "targets": [
+        {
+          "amplitude": 0.55,
+          "radial_velocity_m_s": 13.4,
+          "range_m": 347.2,
+          "reflection_phase_rad": 0.0
+        }
+      ]
+    }
+  },
+  "integration": "4 independent phase-aligned replays of the SAME 64-chirp CPI, not consecutive frames",
+  "looks": 4,
+  "model": "periodic triangular; endpoint-frequency holds during 5 us reversals; prehistory steady-state",
+  "pfa_scope": "nominal IID power model; Hann correlations mean measured false alarms must be reported",
+  "physical_ramps_per_frame": 128,
+  "radar": {
+    "acquisition": {
+      "sample_rate_hz": 50000000.0,
+      "samples_per_ramp": 2500,
+      "valid_range": [
+        340,
+        2490
+      ]
+    },
+    "finite_triangular": true,
+    "requirements": {
+      "max_abs_velocity_m_s": 25.0,
+      "max_range_m": 1000.0,
+      "min_range_m": 10.0,
+      "nominal_range_resolution_m": 1.0,
+      "nominal_velocity_resolution_m_s": 1.0
+    },
+    "waveform": {
+      "bandwidth_hz": 175000000.0,
+      "carrier_hz": 24125000000.0,
+      "frame_rate_hz": 10.0,
+      "ramp_duration_s": 0.00005,
+      "same_slope_chirps": 64,
+      "same_slope_pri_s": 0.00011,
+      "turnaround_s": 5e-6
+    }
+  },
+  "range_bin_m": 0.9959882325581395,
+  "raw_samples": 2500,
+  "real_channels": 1,
+  "schema_version": 2,
+  "seed_rule": "0x53370000 + 4*trial + look; common random numbers across SNR/modes",
+  "snr_definition": "per-target real sample power A^2/2 divided by AWGN variance, before FFT",
+  "snrs_db": [
+    -55.0,
+    -50.0,
+    -45.0,
+    -40.0,
+    -35.0,
+    -30.0,
+    -25.0,
+    -20.0
+  ],
+  "suite": "s7-dd019",
+  "trials_per_snr": 32,
+  "valid_indices_inclusive": [
+    340,
+    2489
+  ],
+  "valid_samples": 2150,
+  "velocity_bin_m_s": 0.8825731806406029
+}

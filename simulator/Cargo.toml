@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/radar-model", "crates/radar-dsp", "crates/radar-validation", "crates/radar-gui"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+publish = false
+
+[workspace.dependencies]
+radar-model = { path = "crates/radar-model" }
+radar-dsp = { path = "crates/radar-dsp" }
+rustfft = "6.4.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

@@ -1,0 +1,10 @@
+[package]
+name = "radar-dsp"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+radar-model.workspace = true
+rustfft.workspace = true
+serde.workspace = true

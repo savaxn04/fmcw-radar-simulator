@@ -1,0 +1,17 @@
+[package]
+name = "radar-gui"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+radar-validation = { path = "../radar-validation" }
+radar-model.workspace = true
+radar-dsp.workspace = true
+eframe = { version = "=0.33.3", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+egui_plot = "=0.34.0"
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+
+[dev-dependencies]
+image = { version = "0.25.10", default-features = false, features = ["png"] }

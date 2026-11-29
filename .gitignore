@@ -1,0 +1,9 @@
+**/target/
+*.exe
+*.pdb
+*.zip
+*.lnk
+__pycache__/
+*.pyc
+/.publication/
+/s7-report.json

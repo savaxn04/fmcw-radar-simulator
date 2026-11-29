@@ -1,0 +1,717 @@
+{
+  "accepted_source_commit": "d8bb7046f95c5c308c4f7757d44cf994de630e00",
+  "accepted_executable_source_commit": "6f56d7ff439839349bd33b7467ee8da8aa34df1d",
+  "accepted_windows_zip_sha256": "a9023ecdf4f0c7bfa753b5a010816e383a65c679b191552e1687cea568fb9e6f",
+  "accepted_windows_executable_sha256": "cf2c47e988ddcf8548051c848a4536c59cb409beacf5138a8395f186e7114179",
+  "source_files": [
+    {
+      "path": "simulator/Cargo.lock",
+      "source_path": "simulator/Cargo.lock",
+      "sha256": "2c3d5717b1c634d15fe2e79fd06683467b10b2885faf4efba0daeae0df1f8570",
+      "bytes": 80167
+    },
+    {
+      "path": "simulator/Cargo.toml",
+      "source_path": "simulator/Cargo.toml",
+      "sha256": "97d6b9e85993ae9d0578caec6c9b396ab1f88b336dfb3d987e75e642dd87e820",
+      "bytes": 401
+    },
+    {
+      "path": "simulator/HEADLESS-CONTRACT.md",
+      "source_path": "simulator/HEADLESS-CONTRACT.md",
+      "sha256": "32801033931a23fa6ac47df819598946aafee1fdb98efbc5fdb89421a27e3954",
+      "bytes": 7123
+    },
+    {
+      "path": "simulator/S2-model.md",
+      "source_path": "simulator/S2-model.md",
+      "sha256": "0f4748f9c493a2d8301ba0806f28fff2bf0e101feba22c617a7116097661b4f1",
+      "bytes": 12787
+    },
+    {
+      "path": "simulator/S3-model.md",
+      "source_path": "simulator/S3-model.md",
+      "sha256": "463eb4c447ac23559fcaace4c183630f7ac27b7d15f8d8a2b8a937ec373a2751",
+      "bytes": 12121
+    },
+    {
+      "path": "simulator/S4-detection.md",
+      "source_path": "simulator/S4-detection.md",
+      "sha256": "120ca0fdf6bd37b9642dd8e953f6dc8dca151aba7c80723c358313174ea30ed6",
+      "bytes": 12631
+    },
+    {
+      "path": "simulator/S5-engine.md",
+      "source_path": "simulator/S5-engine.md",
+      "sha256": "41388a0b83d5aed65a7c1419302ab9eb2d8068c3c7bf71b4ffa2b281fdcc30f8",
+      "bytes": 15111
+    },
+    {
+      "path": "simulator/S6-desktop.md",
+      "source_path": "simulator/S6-desktop.md",
+      "sha256": "9192c6f84b64da50959eef9c6537c7196103c376b3d98bc1fd03218ac8be37cb",
+      "bytes": 11140
+    },
+    {
+      "path": "simulator/USER-GUIDE-uk.md",
+      "source_path": "simulator/USER-GUIDE-uk.md",
+      "sha256": "61f531b99a24cbadc024c7ffffc7c06cf09119fe57c66577bb05754c2cd3bb7f",
+      "bytes": 17509
+    },
+    {
+      "path": "simulator/crates/radar-dsp/Cargo.toml",
+      "source_path": "simulator/crates/radar-dsp/Cargo.toml",
+      "sha256": "ee4c7beb5b89c6d087d7a808813f1aa64ba141094a8e04504af4ce335b1a2d4c",
+      "bytes": 197
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/cfar.rs",
+      "source_path": "simulator/crates/radar-dsp/src/cfar.rs",
+      "sha256": "a9d72effbcd52ade28e7bca12f5925313395d6d78e68637e5a67839025682b1e",
+      "bytes": 10403
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/detection.rs",
+      "source_path": "simulator/crates/radar-dsp/src/detection.rs",
+      "sha256": "a3e41166ba7ebe10889a1923f7fd41f9fef546fc9905bc3d7234ba11787732d6",
+      "bytes": 7435
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/doppler.rs",
+      "source_path": "simulator/crates/radar-dsp/src/doppler.rs",
+      "sha256": "4ebb921fc1e2389c99debb27701241dd93d0a5f741eed57f6ca6c3a58a3f2b20",
+      "bytes": 8716
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/integration.rs",
+      "source_path": "simulator/crates/radar-dsp/src/integration.rs",
+      "sha256": "8acff724a70a4b56bf632834d56d8a213a47c88023a9cfe70f292267fcdcc2c3",
+      "bytes": 2351
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/lib.rs",
+      "source_path": "simulator/crates/radar-dsp/src/lib.rs",
+      "sha256": "acc20f0cf2e43e9eb4573e099baae9e3798fd5e7a922c919e3b2ffb6ddfeb0c8",
+      "bytes": 173
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/range.rs",
+      "source_path": "simulator/crates/radar-dsp/src/range.rs",
+      "sha256": "9c0c1445ec24baa0754ed3274626fa8c88a73551020e372e131cd00b4fea29f1",
+      "bytes": 6426
+    },
+    {
+      "path": "simulator/crates/radar-dsp/src/window.rs",
+      "source_path": "simulator/crates/radar-dsp/src/window.rs",
+      "sha256": "ac286399ac19558730e8617df1fe4d1cf69c4688669f61fb86dfb7b1376f0d49",
+      "bytes": 1474
+    },
+    {
+      "path": "simulator/crates/radar-gui/Cargo.toml",
+      "source_path": "simulator/crates/radar-gui/Cargo.toml",
+      "sha256": "685867bd55f6ae66b65b36fd6b44b99ce9f72d130f1723fd2eb1d25053af1d33",
+      "bytes": 552
+    },
+    {
+      "path": "simulator/crates/radar-gui/examples/native_smoke.rs",
+      "source_path": "simulator/crates/radar-gui/examples/native_smoke.rs",
+      "sha256": "91edabfdfbf7f671bb38c367cf1315d0c2bb55f304ddc77ba844cb2ecbbcfbae",
+      "bytes": 7556
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/app.rs",
+      "source_path": "simulator/crates/radar-gui/src/app.rs",
+      "sha256": "179ac06fa085d0788bb4ae3898cde7abc84cfab5de8d0cb75db0bc05aec34a72",
+      "bytes": 33509
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/batch_job.rs",
+      "source_path": "simulator/crates/radar-gui/src/batch_job.rs",
+      "sha256": "0f72cb42a05d088090787ddbb36163844ee9ef3102ec6158263d7dfc2f0ce501",
+      "bytes": 3902
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/help.rs",
+      "source_path": "simulator/crates/radar-gui/src/help.rs",
+      "sha256": "900dbb33e74eef92cb236e625118b4244982235115e7c3901c13ba0183af373d",
+      "bytes": 18530
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/input.rs",
+      "source_path": "simulator/crates/radar-gui/src/input.rs",
+      "sha256": "059c51cc3a6b5cb572a0da04f347fc276d75a1e096dfd5a57c333be94ed18638",
+      "bytes": 9941
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/job.rs",
+      "source_path": "simulator/crates/radar-gui/src/job.rs",
+      "sha256": "a8b2de66e05ee98ac0b5f9740f97074d1dc8ee923050ce89e494d86f62bf36ad",
+      "bytes": 2911
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/lib.rs",
+      "source_path": "simulator/crates/radar-gui/src/lib.rs",
+      "sha256": "d03c326b9e694b5c8953d09ac5d1d01c2f97d07cd2f4261f406f89688a53c871",
+      "bytes": 249
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/main.rs",
+      "source_path": "simulator/crates/radar-gui/src/main.rs",
+      "sha256": "a76420d6a92032fce5c37bba46fa04f29e1f2436e9c9dc246143a7ee564afb9c",
+      "bytes": 1243
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/plots.rs",
+      "source_path": "simulator/crates/radar-gui/src/plots.rs",
+      "sha256": "c5c5685ede7207185a14ae590383ee276978222abf3a35d3812d48d5ef17bccb",
+      "bytes": 15284
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/report.rs",
+      "source_path": "simulator/crates/radar-gui/src/report.rs",
+      "sha256": "a442761e2502094746b77f03d3666758c7152432319764a82c2d7d93c6e70105",
+      "bytes": 2685
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/scenario_file.rs",
+      "source_path": "simulator/crates/radar-gui/src/scenario_file.rs",
+      "sha256": "40acc50e74b08e7d1bc175d512d8a186243e941ccbac071c5f4fecf5801e5f37",
+      "bytes": 5052
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/shortcut.rs",
+      "source_path": "simulator/crates/radar-gui/src/shortcut.rs",
+      "sha256": "13a3a237aa390f2bc073fa6b25c4863d56a573b1f2330e2f274852e0fa9ca365",
+      "bytes": 1652
+    },
+    {
+      "path": "simulator/crates/radar-gui/src/units.rs",
+      "source_path": "simulator/crates/radar-gui/src/units.rs",
+      "sha256": "ed37596428c44f7a1e3cc211da7a5a98c084a0cc82d100d113032382979e6e0d",
+      "bytes": 5663
+    },
+    {
+      "path": "simulator/crates/radar-gui/tests/desktop.rs",
+      "source_path": "simulator/crates/radar-gui/tests/desktop.rs",
+      "sha256": "9066d6e35c6ea6afb5f1f09d16a72722e0730333c69ee1ad6dda6e3bb87797b3",
+      "bytes": 11547
+    },
+    {
+      "path": "simulator/crates/radar-gui/tests/gui_iteration.rs",
+      "source_path": "simulator/crates/radar-gui/tests/gui_iteration.rs",
+      "sha256": "1a9b3b7c7d3e0b3c3e074ee17218a88f3afa4c15cca80bfb6d7835ea06e835e4",
+      "bytes": 6163
+    },
+    {
+      "path": "simulator/crates/radar-model/Cargo.toml",
+      "source_path": "simulator/crates/radar-model/Cargo.toml",
+      "sha256": "4af13c9a0a0509af1d7e32705fa22fd1741e3be58ca0d57dca45734c8751c551",
+      "bytes": 145
+    },
+    {
+      "path": "simulator/crates/radar-model/src/adc.rs",
+      "source_path": "simulator/crates/radar-model/src/adc.rs",
+      "sha256": "c8bc5c5550b87215736fb44b53234b6b36568f711821d4f0751ce44c948f7d82",
+      "bytes": 7114
+    },
+    {
+      "path": "simulator/crates/radar-model/src/config.rs",
+      "source_path": "simulator/crates/radar-model/src/config.rs",
+      "sha256": "184f87a1710caffcbcad85c495855ab5896192e916b08d15cf5e8d8cd7afc51d",
+      "bytes": 8498
+    },
+    {
+      "path": "simulator/crates/radar-model/src/finite.rs",
+      "source_path": "simulator/crates/radar-model/src/finite.rs",
+      "sha256": "626e361232131976af87872c6c81612f82c18752562415de40fbfc5d7e60b516",
+      "bytes": 1752
+    },
+    {
+      "path": "simulator/crates/radar-model/src/lib.rs",
+      "source_path": "simulator/crates/radar-model/src/lib.rs",
+      "sha256": "5a660816c241bd43a6facd0b4a07a8f87122ad4b3a258abf600a7abe51229f8b",
+      "bytes": 646
+    },
+    {
+      "path": "simulator/crates/radar-model/src/motion.rs",
+      "source_path": "simulator/crates/radar-model/src/motion.rs",
+      "sha256": "92b494b16e188c907b471791658f2524f97f9f373f4c28721f9b44d52165a5a2",
+      "bytes": 8418
+    },
+    {
+      "path": "simulator/crates/radar-model/src/noise.rs",
+      "source_path": "simulator/crates/radar-model/src/noise.rs",
+      "sha256": "950cf16b0264e3d99d5cc04d5d7d154f3895004f9a2a651ba7593ab2343cad86",
+      "bytes": 5007
+    },
+    {
+      "path": "simulator/crates/radar-model/src/quantization.rs",
+      "source_path": "simulator/crates/radar-model/src/quantization.rs",
+      "sha256": "44b2f5969e8e6d33744b45d7bcdd2096823e28b50d878a1c13275502332442db",
+      "bytes": 4435
+    },
+    {
+      "path": "simulator/crates/radar-model/src/scene.rs",
+      "source_path": "simulator/crates/radar-model/src/scene.rs",
+      "sha256": "889b72995f8e23ff333b74976326bb72141b68e8ab435c9e86ac91e7f1848046",
+      "bytes": 4624
+    },
+    {
+      "path": "simulator/crates/radar-model/src/target.rs",
+      "source_path": "simulator/crates/radar-model/src/target.rs",
+      "sha256": "02aee27d84b7c75e1199dc922ec0b41adc569a16e2b86f20f71dae4e675f7e9d",
+      "bytes": 3434
+    },
+    {
+      "path": "simulator/crates/radar-model/src/waveform.rs",
+      "source_path": "simulator/crates/radar-model/src/waveform.rs",
+      "sha256": "6108792a53cc7e1c88387a3d336f14f5c72455a9394c1373706c1c2d61ca88d9",
+      "bytes": 3567
+    },
+    {
+      "path": "simulator/crates/radar-validation/Cargo.toml",
+      "source_path": "simulator/crates/radar-validation/Cargo.toml",
+      "sha256": "dfdb48542c12f7ca5ebdf9b5c382a676f2c677f6e9fa2490bc266909ca6a7735",
+      "bytes": 267
+    },
+    {
+      "path": "simulator/crates/radar-validation/examples/s4.rs",
+      "source_path": "simulator/crates/radar-validation/examples/s4.rs",
+      "sha256": "ba5cfbfbe39d8be5f29336fb2ad7e6ffc842339a3c66d28d7458bf84692d89f8",
+      "bytes": 1410
+    },
+    {
+      "path": "simulator/crates/radar-validation/examples/s7_acceptance_diagnostics.rs",
+      "source_path": "simulator/crates/radar-validation/examples/s7_acceptance_diagnostics.rs",
+      "sha256": "d2e2de64f1f3a0d9c59889c109712d1f2e43f10c5c0e4bb27082490d3cf6b7b5",
+      "bytes": 1364
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/batch.rs",
+      "source_path": "simulator/crates/radar-validation/src/batch.rs",
+      "sha256": "d86db3d93d62868b32c2594048f20de6f304c92527611632a556159c61b6b08b",
+      "bytes": 8931
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/bin/radar-run.rs",
+      "source_path": "simulator/crates/radar-validation/src/bin/radar-run.rs",
+      "sha256": "01e3be4045fc0eff97a2fb94acd555c273ed283c146bfffcf9c3e6ef358eb6c5",
+      "bytes": 3505
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/bin/radar-s7.rs",
+      "source_path": "simulator/crates/radar-validation/src/bin/radar-s7.rs",
+      "sha256": "3ab24457ac0f0201bfb4f27b5f7d039d69d85481efe8e792e88af1c06fb67575",
+      "bytes": 9897
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/criteria.rs",
+      "source_path": "simulator/crates/radar-validation/src/criteria.rs",
+      "sha256": "6369cfbc8c4bf4d7bb2a44a873efba0c3b2ac6bac4633386707ba20ad3c9e5cb",
+      "bytes": 6028
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/detection.rs",
+      "source_path": "simulator/crates/radar-validation/src/detection.rs",
+      "sha256": "6e939fcb8adf5b98db144d492a689e08409234b24fa93a49710c5b4cfdfd5cb2",
+      "bytes": 13793
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/engine.rs",
+      "source_path": "simulator/crates/radar-validation/src/engine.rs",
+      "sha256": "9da6c0a188ea96223666f1e7d52a749fee261da1f6d4fdcac0d140b12590ab0c",
+      "bytes": 5554
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/experiments.rs",
+      "source_path": "simulator/crates/radar-validation/src/experiments.rs",
+      "sha256": "6c59146c5f6255098fc4c0c96016dadbf2faff5f902be1ff33d2ea3cf88dd4bf",
+      "bytes": 4762
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/lib.rs",
+      "source_path": "simulator/crates/radar-validation/src/lib.rs",
+      "sha256": "0d59af2da8f047129460e001b3eac8585f242f48bacd0032d0964070f84c818c",
+      "bytes": 2422
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/main.rs",
+      "source_path": "simulator/crates/radar-validation/src/main.rs",
+      "sha256": "d87ada4a5c9aa8a54bae72a82082e5fde94d5daee1e9a3a9c6b3194ef40a12d9",
+      "bytes": 4246
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/moving.rs",
+      "source_path": "simulator/crates/radar-validation/src/moving.rs",
+      "sha256": "5fd2879c8bbd4f24ef540c8c71b95ef1dbbfed886503347c427d35c1bf2a210f",
+      "bytes": 7341
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/presets.rs",
+      "source_path": "simulator/crates/radar-validation/src/presets.rs",
+      "sha256": "42aeeba2a17163aa4c078fe19ecda15e5b280b6d2e04bcb9e48ecb95747a3cf1",
+      "bytes": 5784
+    },
+    {
+      "path": "simulator/crates/radar-validation/src/scene.rs",
+      "source_path": "simulator/crates/radar-validation/src/scene.rs",
+      "sha256": "278b5aab9a730758308b8e1cafbb8e5b5d71443f084d2137cb6bd851ccdd292f",
+      "bytes": 9672
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/cli.rs",
+      "source_path": "simulator/crates/radar-validation/tests/cli.rs",
+      "sha256": "6f3c822adc956d31e209d6ea2616747d4af90d6a4056f6a4c7d0597124e45bae",
+      "bytes": 1723
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/detections.rs",
+      "source_path": "simulator/crates/radar-validation/tests/detections.rs",
+      "sha256": "20a5e61cefe5bfccccbe335979ead2d4868d00556b2b39f1366fb8482e833249",
+      "bytes": 4216
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/engine.rs",
+      "source_path": "simulator/crates/radar-validation/tests/engine.rs",
+      "sha256": "1b0c023039fe93c83e17b9d08cf3d7552d93da4a92b1b22011f517abdd9c7a53",
+      "bytes": 11067
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/pipeline.rs",
+      "source_path": "simulator/crates/radar-validation/tests/pipeline.rs",
+      "sha256": "027690092ec8b8d4e81526bd3652e36f968aca60f47b0ede3e0db253a5fecbb8",
+      "bytes": 2667
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/range_doppler.rs",
+      "source_path": "simulator/crates/radar-validation/tests/range_doppler.rs",
+      "sha256": "a8625debee9c722b5de3bda95db3e86be53c92b497fba923d962f701054aaed1",
+      "bytes": 5891
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/s7.rs",
+      "source_path": "simulator/crates/radar-validation/tests/s7.rs",
+      "sha256": "86e17bce22c70a429a9c2f07dae877ed17953fcac5bdb2272a11de65f6acb22e",
+      "bytes": 11647
+    },
+    {
+      "path": "simulator/crates/radar-validation/tests/scenes.rs",
+      "source_path": "simulator/crates/radar-validation/tests/scenes.rs",
+      "sha256": "6c33034049966cccc7692693b69a7cd313994cee3d95f2dddeaeefb3134233e3",
+      "bytes": 9158
+    },
+    {
+      "path": "simulator/experiments/s7/data/beat.csv",
+      "source_path": "simulator/experiments/s7/data/beat.csv",
+      "sha256": "f655fcf9703a5be933e04038ae35d8bee1bdfac6d5a8327f7ac4cfddc3e60ab2",
+      "bytes": 87989
+    },
+    {
+      "path": "simulator/experiments/s7/data/doppler.csv",
+      "source_path": "simulator/experiments/s7/data/doppler.csv",
+      "sha256": "09b73778850ef3ef4a8982292311732d6f47fb08da287cbd7c77f4d0f8fe48c8",
+      "bytes": 2608
+    },
+    {
+      "path": "simulator/experiments/s7/data/example.json",
+      "source_path": "simulator/experiments/s7/data/example.json",
+      "sha256": "162eae35797fd7274d3ab7a0bd03a1f549e102e4a3033223503f8aedad864d83",
+      "bytes": 1988174
+    },
+    {
+      "path": "simulator/experiments/s7/data/integration-summary.csv",
+      "source_path": "simulator/experiments/s7/data/integration-summary.csv",
+      "sha256": "e9a8d1d4ea040a9be9ea9155f10bf4788af53cd4d4d116486084a378fabd512d",
+      "bytes": 3227
+    },
+    {
+      "path": "simulator/experiments/s7/data/integration-summary.json",
+      "source_path": "simulator/experiments/s7/data/integration-summary.json",
+      "sha256": "7bb6bd684a51e5a012f1edcc180ac60fb9c4518c720bfaf9adc4b5f369f615a2",
+      "bytes": 10868
+    },
+    {
+      "path": "simulator/experiments/s7/data/integration-trials.csv",
+      "source_path": "simulator/experiments/s7/data/integration-trials.csv",
+      "sha256": "407e6c3479944fe7f32048a0c396d9b01c3f41d046a948c5d46256230a3b117e",
+      "bytes": 99416
+    },
+    {
+      "path": "simulator/experiments/s7/data/integration-trials.json",
+      "source_path": "simulator/experiments/s7/data/integration-trials.json",
+      "sha256": "53325d6c66f1926c035b72e198ca21d1594a4b4f3460fdb209f75062dae8b510",
+      "bytes": 774013
+    },
+    {
+      "path": "simulator/experiments/s7/data/manifest.json",
+      "source_path": "simulator/experiments/s7/data/manifest.json",
+      "sha256": "d1c862bae517efa8166a5340286fc1b65bf1c48ba955dfdfe878af3911890ffd",
+      "bytes": 3469
+    },
+    {
+      "path": "simulator/experiments/s7/data/range-fft.csv",
+      "source_path": "simulator/experiments/s7/data/range-fft.csv",
+      "sha256": "b9f068a0b9295b693451678df5b6aec6f9345a1143818f64104ade94afde6bbf",
+      "bytes": 42016
+    },
+    {
+      "path": "simulator/experiments/s7/data/scenario-targets.csv",
+      "source_path": "simulator/experiments/s7/data/scenario-targets.csv",
+      "sha256": "6907126e84b647afbdc81d258afefdd479289ea592db6632d6bdcbc3bc3754d3",
+      "bytes": 6034
+    },
+    {
+      "path": "simulator/experiments/s7/data/scenario-targets.json",
+      "source_path": "simulator/experiments/s7/data/scenario-targets.json",
+      "sha256": "a847ac473b071b70ef52e78a79ebe749ee44e7e2cf310b8b2a0f75163f1836ba",
+      "bytes": 47037
+    },
+    {
+      "path": "simulator/experiments/s7/data/sha256.json",
+      "source_path": "simulator/experiments/s7/data/sha256.json",
+      "sha256": "dc081de347177d77d7132c9beca77ccfa4e388f693c8ae2f6357f7a08a54c6c7",
+      "bytes": 1177
+    },
+    {
+      "path": "simulator/experiments/s7/data/suite.json",
+      "source_path": "simulator/experiments/s7/data/suite.json",
+      "sha256": "01056f184b24a3b31d6366fc0e086a456db43a4d9f3e62ccdfd09779bd39f5a3",
+      "bytes": 103117
+    },
+    {
+      "path": "simulator/experiments/s7/data/waveform.csv",
+      "source_path": "simulator/experiments/s7/data/waveform.csv",
+      "sha256": "abbc708848b1dbf9c260710ae12df1a10edfa525ff48c654c3eae1e5a2c2fdfe",
+      "bytes": 39251
+    },
+    {
+      "path": "simulator/experiments/s7/evidence/mvp-after.json",
+      "source_path": "simulator/experiments/s7/evidence/mvp-after.json",
+      "sha256": "0878c12889b036b03580648a97a2d897c274abfe659a5eb6e6c66283da44a11b",
+      "bytes": 79903
+    },
+    {
+      "path": "simulator/experiments/s7/evidence/mvp-before.json",
+      "source_path": "simulator/experiments/s7/evidence/mvp-before.json",
+      "sha256": "a9a8628b00e6f26ceadbc4f7a63a0f28fd1fa43d74a80d2463acf7571c434940",
+      "bytes": 74447
+    },
+    {
+      "path": "simulator/experiments/s7/evidence/s7-cli.json",
+      "source_path": "simulator/experiments/s7/evidence/s7-cli.json",
+      "sha256": "01056f184b24a3b31d6366fc0e086a456db43a4d9f3e62ccdfd09779bd39f5a3",
+      "bytes": 103117
+    },
+    {
+      "path": "simulator/experiments/s7/plot_results.py",
+      "source_path": "simulator/experiments/s7/plot_results.py",
+      "sha256": "340240620cc1c9aac3069975ffcf9d4a55d40d080c8c967f7708494b9d99918e",
+      "bytes": 9473
+    },
+    {
+      "path": "simulator/experiments/s7/plots/01-fmcw-waveform.png",
+      "source_path": "simulator/experiments/s7/plots/01-fmcw-waveform.png",
+      "sha256": "8b4ff442011bdc4f9d4f390a277dd794177a9cfb8c4b7becf1dafd86680430a5",
+      "bytes": 168650
+    },
+    {
+      "path": "simulator/experiments/s7/plots/01-fmcw-waveform.svg",
+      "source_path": "simulator/experiments/s7/plots/01-fmcw-waveform.svg",
+      "sha256": "cfc0585211d90f56176e2d5bca708894a8f15dfd6c1cda1382195751f8895c01",
+      "bytes": 40878
+    },
+    {
+      "path": "simulator/experiments/s7/plots/02-beat-signal.png",
+      "source_path": "simulator/experiments/s7/plots/02-beat-signal.png",
+      "sha256": "3c4f47141a8bf0d23abe93cdef196d1ed7222a52e71ed1101a0e0a8e38409c1f",
+      "bytes": 505084
+    },
+    {
+      "path": "simulator/experiments/s7/plots/02-beat-signal.svg",
+      "source_path": "simulator/experiments/s7/plots/02-beat-signal.svg",
+      "sha256": "9559a4c8a59395f9a1e14d48d8f7538312a18578cf9f9404039f3a3ac25d5080",
+      "bytes": 95400
+    },
+    {
+      "path": "simulator/experiments/s7/plots/03-range-fft.png",
+      "source_path": "simulator/experiments/s7/plots/03-range-fft.png",
+      "sha256": "0d9c574281338757a390f343061a3823490174ffcaba8adbe7afbe7883d68438",
+      "bytes": 199236
+    },
+    {
+      "path": "simulator/experiments/s7/plots/03-range-fft.svg",
+      "source_path": "simulator/experiments/s7/plots/03-range-fft.svg",
+      "sha256": "6e80f31fa611dcc9739e3510226efe84abb9f41ab9596e656422f407ca61c35d",
+      "bytes": 56640
+    },
+    {
+      "path": "simulator/experiments/s7/plots/04-doppler-spectrum.png",
+      "source_path": "simulator/experiments/s7/plots/04-doppler-spectrum.png",
+      "sha256": "1b27eee1e77964242eb2518301fcedc2dc91feb9a98e32e78eeaf62f7d9ddcc9",
+      "bytes": 139099
+    },
+    {
+      "path": "simulator/experiments/s7/plots/04-doppler-spectrum.svg",
+      "source_path": "simulator/experiments/s7/plots/04-doppler-spectrum.svg",
+      "sha256": "a70b38db3de757faa4966d0c8411411f4d7b0ae98f3718dc1274ee77293a14f7",
+      "bytes": 46509
+    },
+    {
+      "path": "simulator/experiments/s7/plots/05-range-doppler.png",
+      "source_path": "simulator/experiments/s7/plots/05-range-doppler.png",
+      "sha256": "93d09358d0d290e6b148bac374c99641534e4d1bfc1e358eb8e52e6f28164dd6",
+      "bytes": 306887
+    },
+    {
+      "path": "simulator/experiments/s7/plots/05-range-doppler.svg",
+      "source_path": "simulator/experiments/s7/plots/05-range-doppler.svg",
+      "sha256": "6cca8c6afe161e0ba47f4876b6f66a9e24d4f71220a4d162b27b43c078d295d9",
+      "bytes": 273370
+    },
+    {
+      "path": "simulator/experiments/s7/plots/06-cfar-map.png",
+      "source_path": "simulator/experiments/s7/plots/06-cfar-map.png",
+      "sha256": "01193ffd1c65e50e8ca822b91b2b777a1f0ca2bffe2a8ff64fcb3d8c1cc21694",
+      "bytes": 94250
+    },
+    {
+      "path": "simulator/experiments/s7/plots/06-cfar-map.svg",
+      "source_path": "simulator/experiments/s7/plots/06-cfar-map.svg",
+      "sha256": "208b33a0d82884ad844ae6fa963de8a348cc860d1458bd6568ccf1392432d28d",
+      "bytes": 38634
+    },
+    {
+      "path": "simulator/experiments/s7/plots/07-detected-expected-range.png",
+      "source_path": "simulator/experiments/s7/plots/07-detected-expected-range.png",
+      "sha256": "744234aede6f381fd7c78bf98079c6abe50d64acc2b964361f308c1a8601dcd1",
+      "bytes": 101459
+    },
+    {
+      "path": "simulator/experiments/s7/plots/07-detected-expected-range.svg",
+      "source_path": "simulator/experiments/s7/plots/07-detected-expected-range.svg",
+      "sha256": "d09ee3e6f9df54cd0c758cb5cb11d7f335cc44c5ee68f6ccbe5d60382aa04bd1",
+      "bytes": 32217
+    },
+    {
+      "path": "simulator/experiments/s7/plots/08-detected-expected-velocity.png",
+      "source_path": "simulator/experiments/s7/plots/08-detected-expected-velocity.png",
+      "sha256": "820d0686796cc5c11a01ac1b7eea32446eeaed7a43b434492d446851ea98083b",
+      "bytes": 88693
+    },
+    {
+      "path": "simulator/experiments/s7/plots/08-detected-expected-velocity.svg",
+      "source_path": "simulator/experiments/s7/plots/08-detected-expected-velocity.svg",
+      "sha256": "a25f3c36bd56ba27925d4bbe11274db0d51c51d27e269755e216db40b4046b4c",
+      "bytes": 28684
+    },
+    {
+      "path": "simulator/experiments/s7/plots/09-range-error.png",
+      "source_path": "simulator/experiments/s7/plots/09-range-error.png",
+      "sha256": "2dd338d9f0d7c2a380cdb0cbf1057e459d7f452adf56cdecec5aed7f3dbe4fa8",
+      "bytes": 262409
+    },
+    {
+      "path": "simulator/experiments/s7/plots/09-range-error.svg",
+      "source_path": "simulator/experiments/s7/plots/09-range-error.svg",
+      "sha256": "c25a2b3cc00d1395fb836f1aeb1828273f151c2d8a2e5e29ca7d09a37efceac1",
+      "bytes": 81915
+    },
+    {
+      "path": "simulator/experiments/s7/plots/10-velocity-error.png",
+      "source_path": "simulator/experiments/s7/plots/10-velocity-error.png",
+      "sha256": "0c516b017f632805880cb08d4b8de1726bfe4932d8df64f434ed73864e7c5894",
+      "bytes": 262966
+    },
+    {
+      "path": "simulator/experiments/s7/plots/10-velocity-error.svg",
+      "source_path": "simulator/experiments/s7/plots/10-velocity-error.svg",
+      "sha256": "ad4a80a6f42eb77efc52631d3672af004cb27e11c3a5b276b90c64d47486b204",
+      "bytes": 83269
+    },
+    {
+      "path": "simulator/experiments/s7/plots/11-snr-detection.png",
+      "source_path": "simulator/experiments/s7/plots/11-snr-detection.png",
+      "sha256": "92c481408e6e0c49dd62380d61b46e11afac488f725cd84297dcb5a67874967d",
+      "bytes": 248108
+    },
+    {
+      "path": "simulator/experiments/s7/plots/11-snr-detection.svg",
+      "source_path": "simulator/experiments/s7/plots/11-snr-detection.svg",
+      "sha256": "5a9902b1bca468f04e6d708e8220af17796a78508cb1b76260e384c1fd8ca8c7",
+      "bytes": 66480
+    },
+    {
+      "path": "simulator/experiments/s7/plots/12-integration-comparison.png",
+      "source_path": "simulator/experiments/s7/plots/12-integration-comparison.png",
+      "sha256": "0a8bf941ab8961dee3583196b8b60539ca792c9d681c35612bec50921e13a635",
+      "bytes": 246728
+    },
+    {
+      "path": "simulator/experiments/s7/plots/12-integration-comparison.svg",
+      "source_path": "simulator/experiments/s7/plots/12-integration-comparison.svg",
+      "sha256": "6218d1c4a3788225a2cf59528122f7439d682f3caa6f24f9d0d859da1606e962",
+      "bytes": 90870
+    },
+    {
+      "path": "simulator/experiments/s7/verify_artifacts.py",
+      "source_path": "simulator/experiments/s7/verify_artifacts.py",
+      "sha256": "cd2f017f7337496b8a15ea76f1a7800b68ab65ccd84716909cbbaebc8b57faeb",
+      "bytes": 2881
+    },
+    {
+      "path": "examples/custom-scenario.json",
+      "source_path": "docs/checkpoints/simulator-english-release/custom-scenario.json",
+      "sha256": "b9f102421814cb0a7c5e6168069bc578c3c8343bbcd421dd3e5a33ee59692da7",
+      "bytes": 3225
+    },
+    {
+      "path": "examples/final-clean.json",
+      "source_path": "docs/checkpoints/simulator-english-release/final-clean.json",
+      "sha256": "1cde5d08c2f1e45b12b3e7bdcdd4954dc6b46b6c705a3f7ec211d49cbce4f1ee",
+      "bytes": 5235
+    },
+    {
+      "path": "examples/final-low.json",
+      "source_path": "docs/checkpoints/simulator-english-release/final-low.json",
+      "sha256": "323a53073ba640dc6a906bad0d6d8c35b3ecb9ec1d31bc806288878f7b33f42b",
+      "bytes": 6788
+    },
+    {
+      "path": "examples/final-clean-batch.json",
+      "source_path": "docs/checkpoints/simulator-english-release/final-clean-batch.json",
+      "sha256": "ca3005f5fb354a481abb855c1fc74237f97fa4a78b41bd71e367012667c219cb",
+      "bytes": 103116
+    },
+    {
+      "path": "docs/images/figure-5-2.png",
+      "source_path": "docs/checkpoints/simulator-english-release/figure-5-2.png",
+      "sha256": "082a6bff83f59a77a348bb0749bbf6e149a70df972b1efc41222b9f559afa715",
+      "bytes": 364891
+    },
+    {
+      "path": "docs/images/figure-5-3.png",
+      "source_path": "docs/checkpoints/simulator-english-release/figure-5-3.png",
+      "sha256": "ceda7874a78479c148340511cb73352ce4490faa4eaca26fb86dd04c9c755fd9",
+      "bytes": 591009
+    },
+    {
+      "path": "docs/images/figure-5-4.png",
+      "source_path": "docs/checkpoints/simulator-english-release/figure-5-4.png",
+      "sha256": "ba618094e0cf87af5fa9a319fe73eb4bd932a5378498a38b0cf6c2e2acdb0c98",
+      "bytes": 299277
+    }
+  ],
+  "scope": "Simulator source and synthetic examples only; project history and hardware/thesis sources excluded",
+  "software_license": "No separate project license assigned by the author",
+  "validation_baseline": {
+    "unit_and_integration_tests_passed": 85,
+    "s7": {
+      "passed": 13,
+      "total": 20,
+      "TP": 24,
+      "FP": 10,
+      "FN": 4,
+      "execution_errors": 0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+name: Windows build and tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install accepted Rust toolchain
+        run: rustup toolchain install 1.94.0 --profile minimal --component rustfmt --component clippy
+      - name: Check formatting
+        run: cargo +1.94.0 fmt --all --check --manifest-path simulator/Cargo.toml
+      - name: Test workspace
+        run: cargo +1.94.0 test --workspace --locked --manifest-path simulator/Cargo.toml
+      - name: Check desktop crate
+        run: cargo +1.94.0 clippy --locked --manifest-path simulator/Cargo.toml -p radar-gui --all-targets -- -D warnings
+      - name: Build Windows application
+        run: cargo +1.94.0 build --release --locked --manifest-path simulator/Cargo.toml -p radar-gui

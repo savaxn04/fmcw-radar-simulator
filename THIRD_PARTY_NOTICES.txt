@@ -1,0 +1,940 @@
+Third-party dependency notices
+
+Resolved Windows dependencies of radar-gui, including build dependencies.
+Original notices and font licenses are reproduced in THIRD_PARTY_LICENSES/.
+This file does not assign a license to the original FMCW Radar Simulator code.
+
+ab_glyph-0.2.32
+License expression: Apache-2.0
+Upstream: https://github.com/alexheretic/ab-glyph
+  THIRD_PARTY_LICENSES/ab_glyph-0.2.32/LICENSE
+
+ab_glyph_rasterizer-0.1.10
+License expression: Apache-2.0
+Upstream: https://github.com/alexheretic/ab-glyph
+  THIRD_PARTY_LICENSES/ab_glyph_rasterizer-0.1.10/LICENSE
+
+adler2-2.0.1
+License expression: 0BSD OR MIT OR Apache-2.0
+Upstream: https://github.com/oyvindln/adler2
+  THIRD_PARTY_LICENSES/adler2-2.0.1/LICENSE-0BSD
+  THIRD_PARTY_LICENSES/adler2-2.0.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/adler2-2.0.1/LICENSE-MIT
+
+ahash-0.8.12
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/tkaitchuck/ahash
+  THIRD_PARTY_LICENSES/ahash-0.8.12/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/ahash-0.8.12/LICENSE-MIT
+
+arboard-3.6.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/1Password/arboard
+  THIRD_PARTY_LICENSES/arboard-3.6.1/LICENSE-APACHE.txt
+  THIRD_PARTY_LICENSES/arboard-3.6.1/LICENSE-MIT.txt
+
+arrayvec-0.7.8
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/bluss/arrayvec
+  THIRD_PARTY_LICENSES/arrayvec-0.7.8/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/arrayvec-0.7.8/LICENSE-MIT
+
+autocfg-1.5.1
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/cuviper/autocfg
+  THIRD_PARTY_LICENSES/autocfg-1.5.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/autocfg-1.5.1/LICENSE-MIT
+
+bit-set-0.8.0
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/contain-rs/bit-set
+  THIRD_PARTY_LICENSES/bit-set-0.8.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/bit-set-0.8.0/LICENSE-MIT
+
+bit-vec-0.8.0
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/contain-rs/bit-vec
+  THIRD_PARTY_LICENSES/bit-vec-0.8.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/bit-vec-0.8.0/LICENSE-MIT
+
+bitflags-2.13.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/bitflags/bitflags
+  THIRD_PARTY_LICENSES/bitflags-2.13.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/bitflags-2.13.2/LICENSE-MIT
+
+bytemuck-1.25.2
+License expression: Zlib OR Apache-2.0 OR MIT
+Upstream: https://github.com/Lokathor/bytemuck
+  THIRD_PARTY_LICENSES/bytemuck-1.25.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/bytemuck-1.25.2/LICENSE-MIT
+  THIRD_PARTY_LICENSES/bytemuck-1.25.2/LICENSE-ZLIB
+
+bytemuck_derive-1.12.1
+License expression: Zlib OR Apache-2.0 OR MIT
+Upstream: https://github.com/Lokathor/bytemuck
+  THIRD_PARTY_LICENSES/bytemuck_derive-1.12.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/bytemuck_derive-1.12.1/LICENSE-MIT
+  THIRD_PARTY_LICENSES/bytemuck_derive-1.12.1/LICENSE-ZLIB
+
+byteorder-lite-0.1.0
+License expression: Unlicense OR MIT
+Upstream: https://github.com/image-rs/byteorder-lite
+  THIRD_PARTY_LICENSES/byteorder-lite-0.1.0/LICENSE-MIT
+  THIRD_PARTY_LICENSES/byteorder-lite-0.1.0/UNLICENSE
+
+cfg-if-1.0.5
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-lang/cfg-if
+  THIRD_PARTY_LICENSES/cfg-if-1.0.5/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/cfg-if-1.0.5/LICENSE-MIT
+
+cfg_aliases-0.2.2
+License expression: MIT
+Upstream: https://github.com/katharostech/cfg_aliases
+  THIRD_PARTY_LICENSES/cfg_aliases-0.2.2/LICENSE
+  THIRD_PARTY_LICENSES/cfg_aliases-0.2.2/NOTICES.md
+
+clipboard-win-5.4.1
+License expression: BSL-1.0
+Upstream: https://github.com/DoumanAsh/clipboard-win
+  THIRD_PARTY_LICENSES/clipboard-win-5.4.1/upstream/LICENSE
+
+codespan-reporting-0.12.0
+License expression: Apache-2.0
+Upstream: https://github.com/brendanzab/codespan
+  THIRD_PARTY_LICENSES/codespan-reporting-0.12.0/LICENSE
+
+crc32fast-1.5.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/srijs/rust-crc32fast
+  THIRD_PARTY_LICENSES/crc32fast-1.5.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/crc32fast-1.5.2/LICENSE-MIT
+
+cursor-icon-1.2.0
+License expression: MIT OR Apache-2.0 OR Zlib
+Upstream: https://github.com/rust-windowing/cursor-icon
+  THIRD_PARTY_LICENSES/cursor-icon-1.2.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/cursor-icon-1.2.0/LICENSE-MIT
+  THIRD_PARTY_LICENSES/cursor-icon-1.2.0/LICENSE-ZLIB
+
+displaydoc-0.2.7
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/yaahc/displaydoc
+  THIRD_PARTY_LICENSES/displaydoc-0.2.7/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/displaydoc-0.2.7/LICENSE-MIT
+
+document-features-0.2.12
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/slint-ui/document-features
+  THIRD_PARTY_LICENSES/document-features-0.2.12/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/document-features-0.2.12/LICENSE-MIT
+
+dpi-0.1.2
+License expression: Apache-2.0 AND MIT
+Upstream: https://github.com/rust-windowing/winit
+  THIRD_PARTY_LICENSES/dpi-0.1.2/LICENSE
+  THIRD_PARTY_LICENSES/dpi-0.1.2/LICENSE-LIBM-MIT
+
+ecolor-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui
+  THIRD_PARTY_LICENSES/ecolor-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/ecolor-0.33.3/upstream/LICENSE-MIT
+
+eframe-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/eframe
+  THIRD_PARTY_LICENSES/eframe-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/eframe-0.33.3/upstream/LICENSE-MIT
+
+egui-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui
+  THIRD_PARTY_LICENSES/egui-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/egui-0.33.3/upstream/LICENSE-MIT
+
+egui-wgpu-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/egui-wgpu
+  THIRD_PARTY_LICENSES/egui-wgpu-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/egui-wgpu-0.33.3/upstream/LICENSE-MIT
+
+egui-winit-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/egui-winit
+  THIRD_PARTY_LICENSES/egui-winit-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/egui-winit-0.33.3/upstream/LICENSE-MIT
+
+egui_glow-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/egui_glow
+  THIRD_PARTY_LICENSES/egui_glow-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/egui_glow-0.33.3/upstream/LICENSE-MIT
+
+egui_plot-0.34.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui_plot
+  THIRD_PARTY_LICENSES/egui_plot-0.34.0/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/egui_plot-0.34.0/upstream/LICENSE-MIT
+
+emath-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/emath
+  THIRD_PARTY_LICENSES/emath-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/emath-0.33.3/upstream/LICENSE-MIT
+
+epaint-0.33.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/epaint
+  THIRD_PARTY_LICENSES/epaint-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/epaint-0.33.3/upstream/LICENSE-MIT
+
+epaint_default_fonts-0.33.3
+License expression: (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0
+Upstream: https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts
+  THIRD_PARTY_LICENSES/epaint_default_fonts-0.33.3/fonts/emoji-icon-font-mit-license.txt
+  THIRD_PARTY_LICENSES/epaint_default_fonts-0.33.3/fonts/Hack-Regular.txt
+  THIRD_PARTY_LICENSES/epaint_default_fonts-0.33.3/fonts/OFL.txt
+  THIRD_PARTY_LICENSES/epaint_default_fonts-0.33.3/fonts/UFL.txt
+  THIRD_PARTY_LICENSES/epaint_default_fonts-0.33.3/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/epaint_default_fonts-0.33.3/upstream/LICENSE-MIT
+
+equivalent-1.0.2
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/indexmap-rs/equivalent
+  THIRD_PARTY_LICENSES/equivalent-1.0.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/equivalent-1.0.2/LICENSE-MIT
+
+error-code-3.4.0
+License expression: BSL-1.0
+Upstream: https://github.com/DoumanAsh/error-code
+  THIRD_PARTY_LICENSES/error-code-3.4.0/LICENSE
+
+fax-0.2.7
+License expression: MIT
+Upstream: https://github.com/pdf-rs/fax
+  THIRD_PARTY_LICENSES/fax-0.2.7/LICENSE
+
+fdeflate-0.3.7
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/image-rs/fdeflate
+  THIRD_PARTY_LICENSES/fdeflate-0.3.7/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/fdeflate-0.3.7/LICENSE-MIT
+
+flate2-1.1.10
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-lang/flate2-rs
+  THIRD_PARTY_LICENSES/flate2-1.1.10/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/flate2-1.1.10/LICENSE-MIT
+
+foldhash-0.2.0
+License expression: Zlib
+Upstream: https://github.com/orlp/foldhash
+  THIRD_PARTY_LICENSES/foldhash-0.2.0/LICENSE
+
+form_urlencoded-1.2.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/servo/rust-url
+  THIRD_PARTY_LICENSES/form_urlencoded-1.2.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/form_urlencoded-1.2.2/LICENSE-MIT
+
+getrandom-0.3.4
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-random/getrandom
+  THIRD_PARTY_LICENSES/getrandom-0.3.4/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/getrandom-0.3.4/LICENSE-MIT
+
+gl_generator-0.14.0
+License expression: Apache-2.0
+Upstream: https://github.com/brendanzab/gl-rs/
+  THIRD_PARTY_LICENSES/gl_generator-0.14.0/upstream/LICENSE
+
+glow-0.16.0
+License expression: MIT OR Apache-2.0 OR Zlib
+Upstream: https://github.com/grovesNL/glow
+  THIRD_PARTY_LICENSES/glow-0.16.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/glow-0.16.0/LICENSE-MIT
+  THIRD_PARTY_LICENSES/glow-0.16.0/LICENSE-ZLIB
+
+glutin-0.32.3
+License expression: Apache-2.0
+Upstream: https://github.com/rust-windowing/glutin
+  THIRD_PARTY_LICENSES/glutin-0.32.3/LICENSE
+
+glutin-winit-0.5.0
+License expression: MIT
+Upstream: https://github.com/rust-windowing/glutin
+  THIRD_PARTY_LICENSES/glutin-winit-0.5.0/LICENSE
+
+glutin_egl_sys-0.7.1
+License expression: Apache-2.0
+Upstream: https://github.com/rust-windowing/glutin
+  THIRD_PARTY_LICENSES/glutin_egl_sys-0.7.1/LICENSE
+
+glutin_wgl_sys-0.6.1
+License expression: Apache-2.0
+Upstream: https://github.com/rust-windowing/glutin
+  THIRD_PARTY_LICENSES/glutin_wgl_sys-0.6.1/LICENSE
+
+half-2.7.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/VoidStarKat/half-rs
+  THIRD_PARTY_LICENSES/half-2.7.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/half-2.7.1/LICENSE-MIT
+
+hashbrown-0.16.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-lang/hashbrown
+  THIRD_PARTY_LICENSES/hashbrown-0.16.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/hashbrown-0.16.1/LICENSE-MIT
+
+hashbrown-0.17.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-lang/hashbrown
+  THIRD_PARTY_LICENSES/hashbrown-0.17.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/hashbrown-0.17.1/LICENSE-MIT
+
+hexf-parse-0.2.1
+License expression: CC0-1.0
+Upstream: https://github.com/lifthrasiir/hexf
+  THIRD_PARTY_LICENSES/hexf-parse-0.2.1/upstream/README.md
+
+icu_collections-2.3.0
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_collections-2.3.0/LICENSE
+
+icu_locale_core-2.3.0
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_locale_core-2.3.0/LICENSE
+
+icu_normalizer-2.3.0
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_normalizer-2.3.0/LICENSE
+
+icu_normalizer_data-2.3.0
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_normalizer_data-2.3.0/LICENSE
+
+icu_properties-2.3.0
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_properties-2.3.0/LICENSE
+
+icu_properties_data-2.3.0
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_properties_data-2.3.0/LICENSE
+
+icu_provider-2.3.1
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/icu_provider-2.3.1/LICENSE
+
+idna-1.1.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/servo/rust-url/
+  THIRD_PARTY_LICENSES/idna-1.1.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/idna-1.1.0/LICENSE-MIT
+
+idna_adapter-1.2.2
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/hsivonen/idna_adapter
+  THIRD_PARTY_LICENSES/idna_adapter-1.2.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/idna_adapter-1.2.2/LICENSE-MIT
+
+image-0.25.10
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/image-rs/image
+  THIRD_PARTY_LICENSES/image-0.25.10/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/image-0.25.10/LICENSE-MIT
+
+indexmap-2.14.2
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/indexmap-rs/indexmap
+  THIRD_PARTY_LICENSES/indexmap-2.14.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/indexmap-2.14.2/LICENSE-MIT
+
+itoa-1.0.18
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/itoa
+  THIRD_PARTY_LICENSES/itoa-1.0.18/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/itoa-1.0.18/LICENSE-MIT
+
+khronos_api-3.1.0
+License expression: Apache-2.0
+Upstream: https://github.com/brendanzab/gl-rs/
+  THIRD_PARTY_LICENSES/khronos_api-3.1.0/upstream/LICENSE
+
+libloading-0.8.9
+License expression: ISC
+Upstream: https://github.com/nagisa/rust_libloading/
+  THIRD_PARTY_LICENSES/libloading-0.8.9/LICENSE
+
+libm-0.2.16
+License expression: MIT
+Upstream: https://github.com/rust-lang/compiler-builtins
+  THIRD_PARTY_LICENSES/libm-0.2.16/LICENSE.txt
+
+litemap-0.8.3
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/litemap-0.8.3/LICENSE
+
+litrs-1.0.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/LukasKalbertodt/litrs
+  THIRD_PARTY_LICENSES/litrs-1.0.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/litrs-1.0.0/LICENSE-MIT
+
+lock_api-0.4.14
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/Amanieu/parking_lot
+  THIRD_PARTY_LICENSES/lock_api-0.4.14/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/lock_api-0.4.14/LICENSE-MIT
+
+log-0.4.34
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-lang/log
+  THIRD_PARTY_LICENSES/log-0.4.34/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/log-0.4.34/LICENSE-MIT
+
+memchr-2.8.3
+License expression: Unlicense OR MIT
+Upstream: https://github.com/BurntSushi/memchr
+  THIRD_PARTY_LICENSES/memchr-2.8.3/COPYING
+  THIRD_PARTY_LICENSES/memchr-2.8.3/LICENSE-MIT
+  THIRD_PARTY_LICENSES/memchr-2.8.3/UNLICENSE
+
+memoffset-0.9.1
+License expression: MIT
+Upstream: https://github.com/Gilnaa/memoffset
+  THIRD_PARTY_LICENSES/memoffset-0.9.1/LICENSE
+
+miniz_oxide-0.8.9
+License expression: MIT OR Zlib OR Apache-2.0
+Upstream: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+  THIRD_PARTY_LICENSES/miniz_oxide-0.8.9/LICENSE
+  THIRD_PARTY_LICENSES/miniz_oxide-0.8.9/LICENSE-APACHE.md
+  THIRD_PARTY_LICENSES/miniz_oxide-0.8.9/LICENSE-MIT.md
+  THIRD_PARTY_LICENSES/miniz_oxide-0.8.9/LICENSE-ZLIB.md
+
+miniz_oxide-0.9.1
+License expression: MIT OR Zlib OR Apache-2.0
+Upstream: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+  THIRD_PARTY_LICENSES/miniz_oxide-0.9.1/LICENSE
+  THIRD_PARTY_LICENSES/miniz_oxide-0.9.1/LICENSE-APACHE.md
+  THIRD_PARTY_LICENSES/miniz_oxide-0.9.1/LICENSE-MIT.md
+  THIRD_PARTY_LICENSES/miniz_oxide-0.9.1/LICENSE-ZLIB.md
+
+moxcms-0.8.1
+License expression: BSD-3-Clause OR Apache-2.0
+Upstream: https://github.com/awxkee/moxcms.git
+  THIRD_PARTY_LICENSES/moxcms-0.8.1/LICENSE-APACHE.md
+  THIRD_PARTY_LICENSES/moxcms-0.8.1/LICENSE.md
+
+naga-27.0.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/gfx-rs/wgpu
+  THIRD_PARTY_LICENSES/naga-27.0.3/LICENSE.APACHE
+  THIRD_PARTY_LICENSES/naga-27.0.3/LICENSE.MIT
+
+nohash-hasher-0.2.0
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/paritytech/nohash-hasher
+  THIRD_PARTY_LICENSES/nohash-hasher-0.2.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/nohash-hasher-0.2.0/LICENSE-MIT
+
+num-complex-0.4.6
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-num/num-complex
+  THIRD_PARTY_LICENSES/num-complex-0.4.6/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/num-complex-0.4.6/LICENSE-MIT
+
+num-integer-0.1.47
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-num/num-integer
+  THIRD_PARTY_LICENSES/num-integer-0.1.47/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/num-integer-0.1.47/LICENSE-MIT
+
+num-traits-0.2.19
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-num/num-traits
+  THIRD_PARTY_LICENSES/num-traits-0.2.19/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/num-traits-0.2.19/LICENSE-MIT
+
+once_cell-1.21.4
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/matklad/once_cell
+  THIRD_PARTY_LICENSES/once_cell-1.21.4/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/once_cell-1.21.4/LICENSE-MIT
+
+owned_ttf_parser-0.25.1
+License expression: Apache-2.0
+Upstream: https://github.com/alexheretic/owned-ttf-parser
+  THIRD_PARTY_LICENSES/owned_ttf_parser-0.25.1/LICENSE
+
+parking_lot-0.12.5
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/Amanieu/parking_lot
+  THIRD_PARTY_LICENSES/parking_lot-0.12.5/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/parking_lot-0.12.5/LICENSE-MIT
+
+parking_lot_core-0.9.12
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/Amanieu/parking_lot
+  THIRD_PARTY_LICENSES/parking_lot_core-0.9.12/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/parking_lot_core-0.9.12/LICENSE-MIT
+
+percent-encoding-2.3.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/servo/rust-url/
+  THIRD_PARTY_LICENSES/percent-encoding-2.3.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/percent-encoding-2.3.2/LICENSE-MIT
+
+pin-project-lite-0.2.17
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/taiki-e/pin-project-lite
+  THIRD_PARTY_LICENSES/pin-project-lite-0.2.17/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/pin-project-lite-0.2.17/LICENSE-MIT
+
+png-0.18.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/image-rs/image-png
+  THIRD_PARTY_LICENSES/png-0.18.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/png-0.18.1/LICENSE-MIT
+
+potential_utf-0.1.6
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/potential_utf-0.1.6/LICENSE
+
+primal-check-0.3.4
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/huonw/primal
+  THIRD_PARTY_LICENSES/primal-check-0.3.4/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/primal-check-0.3.4/LICENSE-MIT
+
+proc-macro2-1.0.107
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/proc-macro2
+  THIRD_PARTY_LICENSES/proc-macro2-1.0.107/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/proc-macro2-1.0.107/LICENSE-MIT
+
+profiling-1.0.18
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/aclysma/profiling
+  THIRD_PARTY_LICENSES/profiling-1.0.18/upstream/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/profiling-1.0.18/upstream/LICENSE-MIT
+
+pxfm-0.1.30
+License expression: BSD-3-Clause OR Apache-2.0
+Upstream: https://github.com/awxkee/pxfm
+  THIRD_PARTY_LICENSES/pxfm-0.1.30/LICENSE-APACHE.md
+  THIRD_PARTY_LICENSES/pxfm-0.1.30/LICENSE.md
+
+quick-error-2.0.1
+License expression: MIT/Apache-2.0
+Upstream: http://github.com/tailhook/quick-error
+  THIRD_PARTY_LICENSES/quick-error-2.0.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/quick-error-2.0.1/LICENSE-MIT
+
+quote-1.0.47
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/quote
+  THIRD_PARTY_LICENSES/quote-1.0.47/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/quote-1.0.47/LICENSE-MIT
+
+raw-window-handle-0.6.2
+License expression: MIT OR Apache-2.0 OR Zlib
+Upstream: https://github.com/rust-windowing/raw-window-handle
+  THIRD_PARTY_LICENSES/raw-window-handle-0.6.2/LICENSE-APACHE.md
+  THIRD_PARTY_LICENSES/raw-window-handle-0.6.2/LICENSE-MIT.md
+  THIRD_PARTY_LICENSES/raw-window-handle-0.6.2/LICENSE-ZLIB.md
+
+renderdoc-sys-1.1.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/ebkalderon/renderdoc-rs
+  THIRD_PARTY_LICENSES/renderdoc-sys-1.1.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/renderdoc-sys-1.1.0/LICENSE-MIT
+
+rustc-hash-1.1.0
+License expression: Apache-2.0/MIT
+Upstream: https://github.com/rust-lang-nursery/rustc-hash
+  THIRD_PARTY_LICENSES/rustc-hash-1.1.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/rustc-hash-1.1.0/LICENSE-MIT
+
+rustc-hash-2.1.3
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/rust-lang/rustc-hash
+  THIRD_PARTY_LICENSES/rustc-hash-2.1.3/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/rustc-hash-2.1.3/LICENSE-MIT
+
+rustfft-6.4.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/ejmahler/RustFFT
+  THIRD_PARTY_LICENSES/rustfft-6.4.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/rustfft-6.4.1/LICENSE-MIT
+
+scopeguard-1.2.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/bluss/scopeguard
+  THIRD_PARTY_LICENSES/scopeguard-1.2.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/scopeguard-1.2.0/LICENSE-MIT
+
+serde-1.0.229
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/serde-rs/serde
+  THIRD_PARTY_LICENSES/serde-1.0.229/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/serde-1.0.229/LICENSE-MIT
+
+serde_core-1.0.229
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/serde-rs/serde
+  THIRD_PARTY_LICENSES/serde_core-1.0.229/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/serde_core-1.0.229/LICENSE-MIT
+
+serde_derive-1.0.229
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/serde-rs/serde
+  THIRD_PARTY_LICENSES/serde_derive-1.0.229/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/serde_derive-1.0.229/LICENSE-MIT
+
+serde_json-1.0.151
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/serde-rs/json
+  THIRD_PARTY_LICENSES/serde_json-1.0.151/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/serde_json-1.0.151/LICENSE-MIT
+
+simd-adler32-0.3.10
+License expression: MIT
+Upstream: https://github.com/mcountryman/simd-adler32
+  THIRD_PARTY_LICENSES/simd-adler32-0.3.10/LICENSE.md
+
+smallvec-1.16.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/servo/rust-smallvec
+  THIRD_PARTY_LICENSES/smallvec-1.16.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/smallvec-1.16.2/LICENSE-MIT
+
+smol_str-0.2.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/rust-analyzer/smol_str
+  THIRD_PARTY_LICENSES/smol_str-0.2.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/smol_str-0.2.2/LICENSE-MIT
+
+stable_deref_trait-1.2.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/storyyeller/stable_deref_trait
+  THIRD_PARTY_LICENSES/stable_deref_trait-1.2.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/stable_deref_trait-1.2.1/LICENSE-MIT
+
+static_assertions-1.1.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/nvzqz/static-assertions-rs
+  THIRD_PARTY_LICENSES/static_assertions-1.1.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/static_assertions-1.1.0/LICENSE-MIT
+
+strength_reduce-0.2.4
+License expression: MIT OR Apache-2.0
+Upstream: http://github.com/ejmahler/strength_reduce
+  THIRD_PARTY_LICENSES/strength_reduce-0.2.4/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/strength_reduce-0.2.4/LICENSE-MIT
+
+syn-2.0.119
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/syn
+  THIRD_PARTY_LICENSES/syn-2.0.119/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/syn-2.0.119/LICENSE-MIT
+
+syn-3.0.6
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/syn
+  THIRD_PARTY_LICENSES/syn-3.0.6/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/syn-3.0.6/LICENSE-MIT
+
+synstructure-0.14.0
+License expression: MIT
+Upstream: https://github.com/mystor/synstructure
+  THIRD_PARTY_LICENSES/synstructure-0.14.0/LICENSE
+
+thiserror-2.0.21
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/thiserror
+  THIRD_PARTY_LICENSES/thiserror-2.0.21/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/thiserror-2.0.21/LICENSE-MIT
+
+thiserror-impl-2.0.21
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/dtolnay/thiserror
+  THIRD_PARTY_LICENSES/thiserror-impl-2.0.21/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/thiserror-impl-2.0.21/LICENSE-MIT
+
+tiff-0.11.3
+License expression: MIT
+Upstream: https://github.com/image-rs/image-tiff
+  THIRD_PARTY_LICENSES/tiff-0.11.3/LICENSE
+  THIRD_PARTY_LICENSES/tiff-0.11.3/tests/COPYRIGHT
+
+tinystr-0.8.4
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/tinystr-0.8.4/LICENSE
+
+tracing-0.1.44
+License expression: MIT
+Upstream: https://github.com/tokio-rs/tracing
+  THIRD_PARTY_LICENSES/tracing-0.1.44/LICENSE
+
+tracing-core-0.1.36
+License expression: MIT
+Upstream: https://github.com/tokio-rs/tracing
+  THIRD_PARTY_LICENSES/tracing-core-0.1.36/LICENSE
+  THIRD_PARTY_LICENSES/tracing-core-0.1.36/src/spin/LICENSE
+
+transpose-0.2.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/ejmahler/transpose
+  THIRD_PARTY_LICENSES/transpose-0.2.3/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/transpose-0.2.3/LICENSE-MIT
+
+ttf-parser-0.25.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/harfbuzz/ttf-parser
+  THIRD_PARTY_LICENSES/ttf-parser-0.25.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/ttf-parser-0.25.1/LICENSE-MIT
+  THIRD_PARTY_LICENSES/ttf-parser-0.25.1/tests/fonts/colr_1_LICENSE
+
+type-map-0.5.1
+License expression: MIT/Apache-2.0
+Upstream: https://github.com/kardeiz/type-map
+  THIRD_PARTY_LICENSES/type-map-0.5.1/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/type-map-0.5.1/LICENSE-MIT
+
+unicode-ident-1.0.26
+License expression: (MIT OR Apache-2.0) AND Unicode-3.0
+Upstream: https://github.com/dtolnay/unicode-ident
+  THIRD_PARTY_LICENSES/unicode-ident-1.0.26/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/unicode-ident-1.0.26/LICENSE-MIT
+  THIRD_PARTY_LICENSES/unicode-ident-1.0.26/LICENSE-UNICODE
+
+unicode-segmentation-1.13.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/unicode-rs/unicode-segmentation
+  THIRD_PARTY_LICENSES/unicode-segmentation-1.13.3/COPYRIGHT
+  THIRD_PARTY_LICENSES/unicode-segmentation-1.13.3/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/unicode-segmentation-1.13.3/LICENSE-MIT
+
+unicode-width-0.2.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/unicode-rs/unicode-width
+  THIRD_PARTY_LICENSES/unicode-width-0.2.2/COPYRIGHT
+  THIRD_PARTY_LICENSES/unicode-width-0.2.2/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/unicode-width-0.2.2/LICENSE-MIT
+
+url-2.5.8
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/servo/rust-url
+  THIRD_PARTY_LICENSES/url-2.5.8/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/url-2.5.8/LICENSE-MIT
+
+utf8_iter-1.0.4
+License expression: Apache-2.0 OR MIT
+Upstream: https://github.com/hsivonen/utf8_iter
+  THIRD_PARTY_LICENSES/utf8_iter-1.0.4/COPYRIGHT
+  THIRD_PARTY_LICENSES/utf8_iter-1.0.4/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/utf8_iter-1.0.4/LICENSE-MIT
+
+version_check-0.9.5
+License expression: MIT/Apache-2.0
+Upstream: https://github.com/SergioBenitez/version_check
+  THIRD_PARTY_LICENSES/version_check-0.9.5/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/version_check-0.9.5/LICENSE-MIT
+
+web-time-1.1.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/daxpedda/web-time
+  THIRD_PARTY_LICENSES/web-time-1.1.0/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/web-time-1.1.0/LICENSE-MIT
+
+webbrowser-1.2.4
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/amodm/webbrowser-rs
+  THIRD_PARTY_LICENSES/webbrowser-1.2.4/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/webbrowser-1.2.4/LICENSE-MIT
+
+weezl-0.1.12
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/image-rs/weezl
+  THIRD_PARTY_LICENSES/weezl-0.1.12/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/weezl-0.1.12/LICENSE-MIT
+
+wgpu-27.0.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/gfx-rs/wgpu
+  THIRD_PARTY_LICENSES/wgpu-27.0.1/LICENSE.APACHE
+  THIRD_PARTY_LICENSES/wgpu-27.0.1/LICENSE.MIT
+
+wgpu-core-27.0.3
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/gfx-rs/wgpu
+  THIRD_PARTY_LICENSES/wgpu-core-27.0.3/LICENSE.APACHE
+  THIRD_PARTY_LICENSES/wgpu-core-27.0.3/LICENSE.MIT
+
+wgpu-core-deps-windows-linux-android-27.0.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/gfx-rs/wgpu
+  THIRD_PARTY_LICENSES/wgpu-core-deps-windows-linux-android-27.0.0/LICENSE.APACHE
+  THIRD_PARTY_LICENSES/wgpu-core-deps-windows-linux-android-27.0.0/LICENSE.MIT
+
+wgpu-hal-27.0.4
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/gfx-rs/wgpu
+  THIRD_PARTY_LICENSES/wgpu-hal-27.0.4/LICENSE.APACHE
+  THIRD_PARTY_LICENSES/wgpu-hal-27.0.4/LICENSE.MIT
+
+wgpu-types-27.0.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/gfx-rs/wgpu
+  THIRD_PARTY_LICENSES/wgpu-types-27.0.1/LICENSE.APACHE
+  THIRD_PARTY_LICENSES/wgpu-types-27.0.1/LICENSE.MIT
+
+windows-link-0.2.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows-link-0.2.1/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows-link-0.2.1/license-mit
+
+windows-sys-0.52.0
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows-sys-0.52.0/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows-sys-0.52.0/license-mit
+
+windows-sys-0.60.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows-sys-0.60.2/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows-sys-0.60.2/license-mit
+
+windows-sys-0.61.2
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows-sys-0.61.2/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows-sys-0.61.2/license-mit
+
+windows-targets-0.52.6
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows-targets-0.52.6/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows-targets-0.52.6/license-mit
+
+windows-targets-0.53.5
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows-targets-0.53.5/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows-targets-0.53.5/license-mit
+
+windows_x86_64_msvc-0.52.6
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows_x86_64_msvc-0.52.6/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows_x86_64_msvc-0.52.6/license-mit
+
+windows_x86_64_msvc-0.53.1
+License expression: MIT OR Apache-2.0
+Upstream: https://github.com/microsoft/windows-rs
+  THIRD_PARTY_LICENSES/windows_x86_64_msvc-0.53.1/license-apache-2.0
+  THIRD_PARTY_LICENSES/windows_x86_64_msvc-0.53.1/license-mit
+
+winit-0.30.13
+License expression: Apache-2.0
+Upstream: https://github.com/rust-windowing/winit
+  THIRD_PARTY_LICENSES/winit-0.30.13/LICENSE
+
+writeable-0.6.4
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/writeable-0.6.4/LICENSE
+
+xml-rs-0.8.29
+License expression: MIT
+Upstream: https://github.com/kornelski/xml-rs
+  THIRD_PARTY_LICENSES/xml-rs-0.8.29/LICENSE
+
+yoke-0.8.3
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/yoke-0.8.3/LICENSE
+
+yoke-derive-0.8.3
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/yoke-derive-0.8.3/LICENSE
+
+zerocopy-0.8.59
+License expression: BSD-2-Clause OR Apache-2.0 OR MIT
+Upstream: https://github.com/google/zerocopy
+  THIRD_PARTY_LICENSES/zerocopy-0.8.59/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/zerocopy-0.8.59/LICENSE-BSD
+  THIRD_PARTY_LICENSES/zerocopy-0.8.59/LICENSE-MIT
+
+zerocopy-derive-0.8.59
+License expression: BSD-2-Clause OR Apache-2.0 OR MIT
+Upstream: https://github.com/google/zerocopy
+  THIRD_PARTY_LICENSES/zerocopy-derive-0.8.59/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/zerocopy-derive-0.8.59/LICENSE-BSD
+  THIRD_PARTY_LICENSES/zerocopy-derive-0.8.59/LICENSE-MIT
+
+zerofrom-0.1.8
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/zerofrom-0.1.8/LICENSE
+
+zerofrom-derive-0.1.8
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/zerofrom-derive-0.1.8/LICENSE
+
+zerotrie-0.2.5
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/zerotrie-0.2.5/LICENSE
+
+zerovec-0.11.8
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/zerovec-0.11.8/LICENSE
+
+zerovec-derive-0.11.6
+License expression: Unicode-3.0
+Upstream: https://github.com/unicode-org/icu4x
+  THIRD_PARTY_LICENSES/zerovec-derive-0.11.6/LICENSE
+
+zlib-rs-0.6.8
+License expression: Zlib
+Upstream: https://github.com/trifectatechfoundation/zlib-rs
+  THIRD_PARTY_LICENSES/zlib-rs-0.6.8/LICENSE
+
+zmij-1.0.23
+License expression: MIT
+Upstream: https://github.com/dtolnay/zmij
+  THIRD_PARTY_LICENSES/zmij-1.0.23/LICENSE-MIT
+
+zune-core-0.5.3
+License expression: MIT OR Apache-2.0 OR Zlib
+Upstream: https://github.com/etemesi254/zune-image
+  THIRD_PARTY_LICENSES/zune-core-0.5.3/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/zune-core-0.5.3/LICENSE-MIT
+  THIRD_PARTY_LICENSES/zune-core-0.5.3/LICENSE-ZLIB
+
+zune-jpeg-0.5.15
+License expression: MIT OR Apache-2.0 OR Zlib
+Upstream: https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
+  THIRD_PARTY_LICENSES/zune-jpeg-0.5.15/LICENSE-APACHE
+  THIRD_PARTY_LICENSES/zune-jpeg-0.5.15/LICENSE-MIT
+  THIRD_PARTY_LICENSES/zune-jpeg-0.5.15/LICENSE-ZLIB

@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "date": "2026-11-29",
+  "filename": "FMCW-Radar-Simulator-v0.1.0-Windows-x64.zip",
+  "sha256": "ba2cbc7f607a07221ab832f075180b89de5f343a4c4b69de6cc0711db3e54af5",
+  "bytes": 4692218,
+  "executable_sha256": "cf2c47e988ddcf8548051c848a4536c59cb409beacf5138a8395f186e7114179",
+  "accepted_package_contents_unchanged": true,
+  "addition": "Dependency notices and license texts only",
+  "dependency_packages": 159,
+  "notice_files": 299
+}
