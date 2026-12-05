@@ -6,7 +6,7 @@ A desktop simulator for studying FMCW radar signals, range and radial velocity e
 
 ## Download and run
 
-1. Download `FMCW-Radar-Simulator-v0.1.0-Windows-x64.zip` from [release v0.1.0](https://github.com/savaxn04/fmcw-radar-simulator/releases/tag/v0.1.0).
+1. Download `FMCW-Radar-Simulator-v0.1.1-Windows-x64.zip` from [release v0.1.1](https://github.com/savaxn04/fmcw-radar-simulator/releases/tag/v0.1.1).
 2. Extract the entire ZIP to a writable folder.
 3. Run `radar-gui.exe`. Rust and Cargo are not required for the packaged application.
 4. Choose **Run example**, or load a saved scenario and choose **Run scenario**.
@@ -47,7 +47,7 @@ cargo run --release --locked --manifest-path simulator/Cargo.toml -p radar-valid
 cargo run --release --locked --manifest-path simulator/Cargo.toml -p radar-validation --bin radar-run -- s7 --output s7-report.json
 ```
 
-The accepted S7 batch has **13 of 20 criteria sets satisfied**, with **24 true positives, 10 false positives, 4 false negatives, and 0 execution errors**. Seven unmet scenario criteria remain visible in this version. A validation command can return exit code 2 for unmet criteria while still producing a complete report. These are distinct from the passing software tests.
+The accepted S7 batch has **15 of 20 criteria sets satisfied**, with **26 true positives, 10 false positives, 2 false negatives, and 0 execution errors**. Five unmet scenario criteria remain visible in this version. Version 0.1.1 adds conservative complex-Hann peak separation after CFAR/NMS and recovers both adjacent-target cases without changing scenes or thresholds. Version 0.1.0 remains available with its historical 13/20 result. A validation command can return exit code 2 for unmet criteria while still producing a complete report. These are distinct from the passing software tests.
 
 ## Repository contents
 
@@ -57,16 +57,17 @@ The accepted S7 batch has **13 of 20 criteria sets satisfied**, with **24 true p
 | `simulator/crates/radar-dsp` | FFT, windows, integration, CFAR and detections |
 | `simulator/crates/radar-validation` | Scenarios, metrics and command-line tools |
 | `simulator/crates/radar-gui` | Desktop interface and background processing |
-| `simulator/experiments/s7` | Synthetic experiment inputs, results and plots |
+| `simulator/experiments/s7` | Historical 0.1.0 experiment inputs, results and plots |
+| `simulator/experiments/extraction-2026-12-05` | Current 0.1.1 comparison, controls, reports and plots |
 | `examples` | A saved scenario and example JSON reports |
 | `docs/images` | Screenshots of the accepted application |
 | `PROVENANCE.json` | Original source revisions and file hashes |
 
-See the [validation notes](docs/checkpoints/simulator-s7-validation.md) and the [Ukrainian user guide](simulator/USER-GUIDE-uk.md) for interpretation of results. Scenario JSON and result-report JSON have different purposes: open `examples/custom-scenario.json` as a scenario; the `final-*.json` files are exported reports.
+See the [current validation notes](docs/checkpoints/simulator-extraction-20261205.md) and the [Ukrainian user guide](simulator/USER-GUIDE-uk.md) for interpretation of results. Scenario JSON and result-report JSON have different purposes: open `examples/custom-scenario.json` as a scenario; the `final-*.json` files are exported reports.
 
 ## Cite this software
 
-Savchenko, D. (2026). *FMCW Radar Simulator* (Version 0.1.0) [Computer software]. https://github.com/savaxn04/fmcw-radar-simulator/releases/tag/v0.1.0
+Savchenko, D. (2026). *FMCW Radar Simulator* (Version 0.1.1) [Computer software]. https://github.com/savaxn04/fmcw-radar-simulator/releases/tag/v0.1.1
 
 Machine-readable citation metadata is in [CITATION.cff](CITATION.cff). Cite a tagged release to identify the version used in an experiment or thesis.
 

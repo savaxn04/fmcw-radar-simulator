@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "engine_version": "0.1.0",
+  "engine_version": "0.1.1",
   "batch_id": "s7-dd019",
   "runs": [
     {
@@ -2806,7 +2806,7 @@
         "cfar_training_cells": 144,
         "cfar_threshold_multiplier": 11.985674181138535,
         "raw_cfar_hits": 1638,
-        "detection_count": 1,
+        "detection_count": 2,
         "detections": [
           {
             "range_bin": 251,
@@ -2818,44 +2818,49 @@
             "threshold": 1e-12,
             "cfar_threshold": 1.0370482549222606e-20,
             "training_noise_power": 8.65239818177462e-22
+          },
+          {
+            "range_bin": 250,
+            "doppler_row": 32,
+            "signed_doppler_bin": 0,
+            "range_m": 248.9970581395349,
+            "radial_velocity_m_s": 0.0,
+            "power": 0.2208164058577785,
+            "threshold": 1e-12,
+            "cfar_threshold": 1.0370553472634745e-20,
+            "training_noise_power": 8.652457355260456e-22
           }
         ],
         "metrics": {
-          "true_positives": 1,
+          "true_positives": 2,
           "false_positives": 0,
-          "false_negatives": 1,
+          "false_negatives": 0,
           "precision": 1.0,
-          "recall": 0.5,
+          "recall": 1.0,
           "matches": [
             {
               "truth_index": 0,
+              "detection_index": 1,
+              "apparent_range_error_m": 0.0,
+              "geometric_range_error_m": 0.0,
+              "velocity_error_m_s": 0.0
+            },
+            {
+              "truth_index": 1,
               "detection_index": 0,
-              "apparent_range_error_m": 0.9959882325581191,
-              "geometric_range_error_m": 0.9959882325581191,
+              "apparent_range_error_m": 0.0,
+              "geometric_range_error_m": 0.0,
               "velocity_error_m_s": 0.0
             }
           ],
-          "mean_absolute_apparent_range_error_m": 0.9959882325581191,
-          "mean_absolute_geometric_range_error_m": 0.9959882325581191,
+          "mean_absolute_apparent_range_error_m": 0.0,
+          "mean_absolute_geometric_range_error_m": 0.0,
           "mean_absolute_velocity_error_m_s": 0.0
         }
       },
       "validation": {
-        "passed": false,
-        "failures": [
-          {
-            "reason": "count_exceeded",
-            "metric": "missed_targets",
-            "actual": 1,
-            "maximum": 0
-          },
-          {
-            "reason": "below_minimum",
-            "metric": "recall",
-            "actual": 0.5,
-            "minimum": 1.0
-          }
-        ]
+        "passed": true,
+        "failures": []
       }
     },
     {
@@ -2977,7 +2982,7 @@
         "cfar_training_cells": 144,
         "cfar_threshold_multiplier": 11.985674181138535,
         "raw_cfar_hits": 1231,
-        "detection_count": 1,
+        "detection_count": 2,
         "detections": [
           {
             "range_bin": 250,
@@ -2989,14 +2994,25 @@
             "threshold": 3.487312702526972e-7,
             "cfar_threshold": 3.487312702526972e-7,
             "training_noise_power": 2.9095674134166293e-8
+          },
+          {
+            "range_bin": 250,
+            "doppler_row": 38,
+            "signed_doppler_bin": 6,
+            "range_m": 248.9970581395349,
+            "radial_velocity_m_s": 5.295439083843617,
+            "power": 0.07504832312129119,
+            "threshold": 3.38666607997431e-7,
+            "cfar_threshold": 3.38666607997431e-7,
+            "training_noise_power": 2.8255949801336964e-8
           }
         ],
         "metrics": {
-          "true_positives": 1,
+          "true_positives": 2,
           "false_positives": 0,
-          "false_negatives": 1,
+          "false_negatives": 0,
           "precision": 1.0,
-          "recall": 0.5,
+          "recall": 1.0,
           "matches": [
             {
               "truth_index": 0,
@@ -3004,29 +3020,23 @@
               "apparent_range_error_m": -0.046078992150995646,
               "geometric_range_error_m": -0.01565817208432918,
               "velocity_error_m_s": -8.881784197001252e-16
+            },
+            {
+              "truth_index": 1,
+              "detection_index": 1,
+              "apparent_range_error_m": -0.05529479030784046,
+              "geometric_range_error_m": -0.018789806501189332,
+              "velocity_error_m_s": 0.0
             }
           ],
-          "mean_absolute_apparent_range_error_m": 0.046078992150995646,
-          "mean_absolute_geometric_range_error_m": 0.01565817208432918,
-          "mean_absolute_velocity_error_m_s": 8.881784197001252e-16
+          "mean_absolute_apparent_range_error_m": 0.05068689122941805,
+          "mean_absolute_geometric_range_error_m": 0.017223989292759256,
+          "mean_absolute_velocity_error_m_s": 4.440892098500626e-16
         }
       },
       "validation": {
-        "passed": false,
-        "failures": [
-          {
-            "reason": "count_exceeded",
-            "metric": "missed_targets",
-            "actual": 1,
-            "maximum": 0
-          },
-          {
-            "reason": "below_minimum",
-            "metric": "recall",
-            "actual": 0.5,
-            "minimum": 1.0
-          }
-        ]
+        "passed": true,
+        "failures": []
       }
     },
     {
@@ -3348,19 +3358,19 @@
     "completed_runs": 20,
     "execution_failed_runs": 0,
     "metric_runs": 20,
-    "passed_runs": 13,
-    "failed_runs": 7,
-    "true_positives": 24,
+    "passed_runs": 15,
+    "failed_runs": 5,
+    "true_positives": 26,
     "false_positives": 10,
-    "false_negatives": 4,
-    "precision": 0.7058823529411765,
-    "recall": 0.8571428571428571,
-    "matched_error_count": 24,
-    "mean_absolute_range_error_m": 0.34941825950900607,
-    "max_absolute_range_error_m": 0.9959882325581191,
-    "mean_absolute_geometric_range_error_m": 0.35881433474770075,
-    "max_absolute_geometric_range_error_m": 0.9959882325581191,
-    "mean_absolute_velocity_error_m_s": 0.167094951375805,
+    "false_negatives": 2,
+    "precision": 0.7222222222222222,
+    "recall": 0.9285714285714286,
+    "matched_error_count": 26,
+    "mean_absolute_range_error_m": 0.28635941484484106,
+    "max_absolute_range_error_m": 0.49037692971688784,
+    "mean_absolute_geometric_range_error_m": 0.2936286772264572,
+    "max_absolute_geometric_range_error_m": 0.5593284883720884,
+    "mean_absolute_velocity_error_m_s": 0.15424149357766612,
     "max_absolute_velocity_error_m_s": 0.3560245289684403
   }
 }

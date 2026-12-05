@@ -45,6 +45,8 @@ pub fn range_fft_cpi(
 /// Doppler sign is normalized for ramp direction; +velocity means receding.
 #[derive(Debug, Clone, PartialEq)]
 pub struct RangeDopplerMap {
+    /// Actual VALID FFT length; positive-bin count alone cannot distinguish odd N.
+    pub range_fft_len: usize,
     pub coefficients: Vec<Vec<Complex<f64>>>,
     pub range_axis_m: Vec<f64>,
     pub doppler_axis_hz: Vec<f64>,
@@ -117,6 +119,7 @@ pub fn doppler_fft(cpi: &RangeFftCpi, window: Window) -> Result<RangeDopplerMap,
         .map(|f| f * cpi.config.wavelength_m() / 2.0)
         .collect();
     Ok(RangeDopplerMap {
+        range_fft_len: cpi.config.valid_samples(),
         coefficients,
         range_axis_m: (0..n_range)
             .map(|r| r as f64 * cpi.config.range_bin_spacing_m())

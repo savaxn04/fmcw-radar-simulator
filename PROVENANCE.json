@@ -1,62 +1,32 @@
 {
-  "accepted_source_commit": "d8bb7046f95c5c308c4f7757d44cf994de630e00",
-  "accepted_executable_source_commit": "6f56d7ff439839349bd33b7467ee8da8aa34df1d",
-  "accepted_windows_zip_sha256": "a9023ecdf4f0c7bfa753b5a010816e383a65c679b191552e1687cea568fb9e6f",
-  "accepted_windows_executable_sha256": "cf2c47e988ddcf8548051c848a4536c59cb409beacf5138a8395f186e7114179",
+  "version": "0.1.1",
+  "date": "2026-12-05",
+  "accepted_source_commit": "463ea0a3e7098043ff603495c69c0c856e790426",
+  "accepted_local_zip_sha256": "09519950c4b84cf6ca5237cc5f6e1a4bdff518b69f43bfa98b906d127143fbff",
+  "binary_sha256": {
+    "radar-gui.exe": "fa06e021fa44b75c400cc3c65f53a53edee159f19838f0692f880e42fc1546cd",
+    "radar-run.exe": "99ed307844d1f672481da075e4be8664425a2e5c47290b3e03013e0e8f23bee2"
+  },
+  "note": "All accepted local package entries remain byte-identical. Publication adds unchanged dependency notices and this origin record.",
+  "public_baseline_commit": "d77007779a0895e303a3e9db5fc2504f53e411c7",
   "source_files": [
     {
       "path": "simulator/Cargo.lock",
       "source_path": "simulator/Cargo.lock",
-      "sha256": "2c3d5717b1c634d15fe2e79fd06683467b10b2885faf4efba0daeae0df1f8570",
+      "sha256": "e91c8e2d890ae547307d41dc845d8bd837a84c8560f236ae0bceef9bc59ff638",
       "bytes": 80167
     },
     {
       "path": "simulator/Cargo.toml",
       "source_path": "simulator/Cargo.toml",
-      "sha256": "97d6b9e85993ae9d0578caec6c9b396ab1f88b336dfb3d987e75e642dd87e820",
+      "sha256": "f597b3f86226fa932d2ab803fbd5456a345da43bb5e4b882d52487790eb147c5",
       "bytes": 401
-    },
-    {
-      "path": "simulator/HEADLESS-CONTRACT.md",
-      "source_path": "simulator/HEADLESS-CONTRACT.md",
-      "sha256": "32801033931a23fa6ac47df819598946aafee1fdb98efbc5fdb89421a27e3954",
-      "bytes": 7123
-    },
-    {
-      "path": "simulator/S2-model.md",
-      "source_path": "simulator/S2-model.md",
-      "sha256": "0f4748f9c493a2d8301ba0806f28fff2bf0e101feba22c617a7116097661b4f1",
-      "bytes": 12787
-    },
-    {
-      "path": "simulator/S3-model.md",
-      "source_path": "simulator/S3-model.md",
-      "sha256": "463eb4c447ac23559fcaace4c183630f7ac27b7d15f8d8a2b8a937ec373a2751",
-      "bytes": 12121
-    },
-    {
-      "path": "simulator/S4-detection.md",
-      "source_path": "simulator/S4-detection.md",
-      "sha256": "120ca0fdf6bd37b9642dd8e953f6dc8dca151aba7c80723c358313174ea30ed6",
-      "bytes": 12631
-    },
-    {
-      "path": "simulator/S5-engine.md",
-      "source_path": "simulator/S5-engine.md",
-      "sha256": "41388a0b83d5aed65a7c1419302ab9eb2d8068c3c7bf71b4ffa2b281fdcc30f8",
-      "bytes": 15111
-    },
-    {
-      "path": "simulator/S6-desktop.md",
-      "source_path": "simulator/S6-desktop.md",
-      "sha256": "9192c6f84b64da50959eef9c6537c7196103c376b3d98bc1fd03218ac8be37cb",
-      "bytes": 11140
     },
     {
       "path": "simulator/USER-GUIDE-uk.md",
       "source_path": "simulator/USER-GUIDE-uk.md",
-      "sha256": "61f531b99a24cbadc024c7ffffc7c06cf09119fe57c66577bb05754c2cd3bb7f",
-      "bytes": 17509
+      "sha256": "024a48d29c91910f723fe384e41d6d056b0aa9567f67d5f6dd0a0cec83048810",
+      "bytes": 17869
     },
     {
       "path": "simulator/crates/radar-dsp/Cargo.toml",
@@ -71,16 +41,22 @@
       "bytes": 10403
     },
     {
+      "path": "simulator/crates/radar-dsp/src/deblend.rs",
+      "source_path": "simulator/crates/radar-dsp/src/deblend.rs",
+      "sha256": "8141bdcf0621b40315dd058c20d1ca7b863df2652b1e790bb1455d422fe875c2",
+      "bytes": 14986
+    },
+    {
       "path": "simulator/crates/radar-dsp/src/detection.rs",
       "source_path": "simulator/crates/radar-dsp/src/detection.rs",
-      "sha256": "a3e41166ba7ebe10889a1923f7fd41f9fef546fc9905bc3d7234ba11787732d6",
-      "bytes": 7435
+      "sha256": "afcd21598a51d0899da3e22466158c78592f6921e20a1688195f982ce5f9dae2",
+      "bytes": 7747
     },
     {
       "path": "simulator/crates/radar-dsp/src/doppler.rs",
       "source_path": "simulator/crates/radar-dsp/src/doppler.rs",
-      "sha256": "4ebb921fc1e2389c99debb27701241dd93d0a5f741eed57f6ca6c3a58a3f2b20",
-      "bytes": 8716
+      "sha256": "3a007f344937375e42d2de1d3ccefd5d807439f351b07dbcdd0f4b81055d982a",
+      "bytes": 8881
     },
     {
       "path": "simulator/crates/radar-dsp/src/integration.rs",
@@ -91,8 +67,8 @@
     {
       "path": "simulator/crates/radar-dsp/src/lib.rs",
       "source_path": "simulator/crates/radar-dsp/src/lib.rs",
-      "sha256": "acc20f0cf2e43e9eb4573e099baae9e3798fd5e7a922c919e3b2ffb6ddfeb0c8",
-      "bytes": 173
+      "sha256": "43299bedea20b84f4fe743312e27afb613d12000d6aa826e12cf690dd3c8ba03",
+      "bytes": 186
     },
     {
       "path": "simulator/crates/radar-dsp/src/range.rs",
@@ -193,8 +169,8 @@
     {
       "path": "simulator/crates/radar-gui/tests/desktop.rs",
       "source_path": "simulator/crates/radar-gui/tests/desktop.rs",
-      "sha256": "9066d6e35c6ea6afb5f1f09d16a72722e0730333c69ee1ad6dda6e3bb87797b3",
-      "bytes": 11547
+      "sha256": "608507fad3b9264a969b714bc594b03d8086d3c2a3fa31f235d8009fa2d8b221",
+      "bytes": 12592
     },
     {
       "path": "simulator/crates/radar-gui/tests/gui_iteration.rs",
@@ -273,6 +249,12 @@
       "source_path": "simulator/crates/radar-validation/Cargo.toml",
       "sha256": "dfdb48542c12f7ca5ebdf9b5c382a676f2c677f6e9fa2490bc266909ca6a7735",
       "bytes": 267
+    },
+    {
+      "path": "simulator/crates/radar-validation/examples/peak_extraction_audit.rs",
+      "source_path": "simulator/crates/radar-validation/examples/peak_extraction_audit.rs",
+      "sha256": "09868d9d735e658d0c4395cdd3b54a0e084804dd89880f1fd97fbf56d5860824",
+      "bytes": 3391
     },
     {
       "path": "simulator/crates/radar-validation/examples/s4.rs",
@@ -377,6 +359,12 @@
       "bytes": 11067
     },
     {
+      "path": "simulator/crates/radar-validation/tests/peak_extraction.rs",
+      "source_path": "simulator/crates/radar-validation/tests/peak_extraction.rs",
+      "sha256": "4297cd1ec24e4aa9231c94aae8b0966257a5b334d8da1b4ac4c72f7f3c5f3e6c",
+      "bytes": 2673
+    },
+    {
       "path": "simulator/crates/radar-validation/tests/pipeline.rs",
       "source_path": "simulator/crates/radar-validation/tests/pipeline.rs",
       "sha256": "027690092ec8b8d4e81526bd3652e36f968aca60f47b0ede3e0db253a5fecbb8",
@@ -401,317 +389,147 @@
       "bytes": 9158
     },
     {
-      "path": "simulator/experiments/s7/data/beat.csv",
-      "source_path": "simulator/experiments/s7/data/beat.csv",
-      "sha256": "f655fcf9703a5be933e04038ae35d8bee1bdfac6d5a8327f7ac4cfddc3e60ab2",
-      "bytes": 87989
+      "path": "simulator/crates/radar-validation/tests/support/extraction_controls.rs",
+      "source_path": "simulator/crates/radar-validation/tests/support/extraction_controls.rs",
+      "sha256": "4ecc2bb82c64024c7bd0b52bbbf17f6d7af73d0d245f4be40c2bf4c5c535889a",
+      "bytes": 3061
     },
     {
-      "path": "simulator/experiments/s7/data/doppler.csv",
-      "source_path": "simulator/experiments/s7/data/doppler.csv",
-      "sha256": "09b73778850ef3ef4a8982292311732d6f47fb08da287cbd7c77f4d0f8fe48c8",
-      "bytes": 2608
+      "path": "simulator/experiments/extraction-2026-12-05/adjacent-doppler.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/adjacent-doppler.png",
+      "sha256": "5591d5a0d1584e6748b0100aefdd9709b9e0584ba767fd80b177bf87d094dc28",
+      "bytes": 158854
     },
     {
-      "path": "simulator/experiments/s7/data/example.json",
-      "source_path": "simulator/experiments/s7/data/example.json",
-      "sha256": "162eae35797fd7274d3ab7a0bd03a1f549e102e4a3033223503f8aedad864d83",
-      "bytes": 1988174
+      "path": "simulator/experiments/extraction-2026-12-05/adjacent-doppler.svg",
+      "source_path": "simulator/experiments/extraction-2026-12-05/adjacent-doppler.svg",
+      "sha256": "2563328d2f36ccda439674519a898d35d03a72114e26f398efc5da2de4aabfed",
+      "bytes": 82466
     },
     {
-      "path": "simulator/experiments/s7/data/integration-summary.csv",
-      "source_path": "simulator/experiments/s7/data/integration-summary.csv",
-      "sha256": "e9a8d1d4ea040a9be9ea9155f10bf4788af53cd4d4d116486084a378fabd512d",
-      "bytes": 3227
+      "path": "simulator/experiments/extraction-2026-12-05/adjacent-range.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/adjacent-range.png",
+      "sha256": "4d9b9832498118d08a27c0ccb813e4e481a6483da32f33576d0b6e5ad683e2ad",
+      "bytes": 140318
     },
     {
-      "path": "simulator/experiments/s7/data/integration-summary.json",
-      "source_path": "simulator/experiments/s7/data/integration-summary.json",
-      "sha256": "7bb6bd684a51e5a012f1edcc180ac60fb9c4518c720bfaf9adc4b5f369f615a2",
-      "bytes": 10868
+      "path": "simulator/experiments/extraction-2026-12-05/adjacent-range.svg",
+      "source_path": "simulator/experiments/extraction-2026-12-05/adjacent-range.svg",
+      "sha256": "101ade010ad1e292dc75c43a09a6683354b5039de6fd1ea492d72905c56934fb",
+      "bytes": 70929
     },
     {
-      "path": "simulator/experiments/s7/data/integration-trials.csv",
-      "source_path": "simulator/experiments/s7/data/integration-trials.csv",
-      "sha256": "407e6c3479944fe7f32048a0c396d9b01c3f41d046a948c5d46256230a3b117e",
-      "bytes": 99416
+      "path": "simulator/experiments/extraction-2026-12-05/before-after-20.csv",
+      "source_path": "simulator/experiments/extraction-2026-12-05/before-after-20.csv",
+      "sha256": "20bfb258d78521ed66f40dfc15ac4e25223a8cffb71eb3996d99eb452274d47a",
+      "bytes": 2361
     },
     {
-      "path": "simulator/experiments/s7/data/integration-trials.json",
-      "source_path": "simulator/experiments/s7/data/integration-trials.json",
-      "sha256": "53325d6c66f1926c035b72e198ca21d1594a4b4f3460fdb209f75062dae8b510",
-      "bytes": 774013
+      "path": "simulator/experiments/extraction-2026-12-05/before-after-summary.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/before-after-summary.png",
+      "sha256": "b7091e314532a988b0036532d448ac800ef24c5f35377be26c8b7d12c149798f",
+      "bytes": 62354
     },
     {
-      "path": "simulator/experiments/s7/data/manifest.json",
-      "source_path": "simulator/experiments/s7/data/manifest.json",
-      "sha256": "d1c862bae517efa8166a5340286fc1b65bf1c48ba955dfdfe878af3911890ffd",
-      "bytes": 3469
+      "path": "simulator/experiments/extraction-2026-12-05/before-after-summary.svg",
+      "source_path": "simulator/experiments/extraction-2026-12-05/before-after-summary.svg",
+      "sha256": "1f6914c88749fc1b0f75aeb2f62821e64bfc991d886df9deec95bb221483fadd",
+      "bytes": 28019
     },
     {
-      "path": "simulator/experiments/s7/data/range-fft.csv",
-      "source_path": "simulator/experiments/s7/data/range-fft.csv",
-      "sha256": "b9f068a0b9295b693451678df5b6aec6f9345a1143818f64104ade94afde6bbf",
-      "bytes": 42016
-    },
-    {
-      "path": "simulator/experiments/s7/data/scenario-targets.csv",
-      "source_path": "simulator/experiments/s7/data/scenario-targets.csv",
-      "sha256": "6907126e84b647afbdc81d258afefdd479289ea592db6632d6bdcbc3bc3754d3",
-      "bytes": 6034
-    },
-    {
-      "path": "simulator/experiments/s7/data/scenario-targets.json",
-      "source_path": "simulator/experiments/s7/data/scenario-targets.json",
-      "sha256": "a847ac473b071b70ef52e78a79ebe749ee44e7e2cf310b8b2a0f75163f1836ba",
-      "bytes": 47037
-    },
-    {
-      "path": "simulator/experiments/s7/data/sha256.json",
-      "source_path": "simulator/experiments/s7/data/sha256.json",
-      "sha256": "dc081de347177d77d7132c9beca77ccfa4e388f693c8ae2f6357f7a08a54c6c7",
-      "bytes": 1177
-    },
-    {
-      "path": "simulator/experiments/s7/data/suite.json",
-      "source_path": "simulator/experiments/s7/data/suite.json",
-      "sha256": "01056f184b24a3b31d6366fc0e086a456db43a4d9f3e62ccdfd09779bd39f5a3",
-      "bytes": 103117
-    },
-    {
-      "path": "simulator/experiments/s7/data/waveform.csv",
-      "source_path": "simulator/experiments/s7/data/waveform.csv",
-      "sha256": "abbc708848b1dbf9c260710ae12df1a10edfa525ff48c654c3eae1e5a2c2fdfe",
-      "bytes": 39251
-    },
-    {
-      "path": "simulator/experiments/s7/evidence/mvp-after.json",
-      "source_path": "simulator/experiments/s7/evidence/mvp-after.json",
-      "sha256": "0878c12889b036b03580648a97a2d897c274abfe659a5eb6e6c66283da44a11b",
+      "path": "simulator/experiments/extraction-2026-12-05/mvp.json",
+      "source_path": "simulator/experiments/extraction-2026-12-05/mvp.json",
+      "sha256": "02081aa718ac1587f272e2417b5357994b79c0a8b24c81ee334b37103e8ef9c2",
       "bytes": 79903
     },
     {
-      "path": "simulator/experiments/s7/evidence/mvp-before.json",
-      "source_path": "simulator/experiments/s7/evidence/mvp-before.json",
-      "sha256": "a9a8628b00e6f26ceadbc4f7a63a0f28fd1fa43d74a80d2463acf7571c434940",
-      "bytes": 74447
+      "path": "simulator/experiments/extraction-2026-12-05/native-adc.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native-adc.png",
+      "sha256": "07ed00bae090c8bb1169fa7a783a02ac09325ef8a97155d26ba7ad88e50b9d20",
+      "bytes": 825664
     },
     {
-      "path": "simulator/experiments/s7/evidence/s7-cli.json",
-      "source_path": "simulator/experiments/s7/evidence/s7-cli.json",
-      "sha256": "01056f184b24a3b31d6366fc0e086a456db43a4d9f3e62ccdfd09779bd39f5a3",
-      "bytes": 103117
+      "path": "simulator/experiments/extraction-2026-12-05/native-batch.json",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native-batch.json",
+      "sha256": "8be66f5071d16b351454d7b22f0865db984e148261180ac5eed3c7bbcd7600be",
+      "bytes": 103727
     },
     {
-      "path": "simulator/experiments/s7/plot_results.py",
-      "source_path": "simulator/experiments/s7/plot_results.py",
-      "sha256": "340240620cc1c9aac3069975ffcf9d4a55d40d080c8c967f7708494b9d99918e",
-      "bytes": 9473
+      "path": "simulator/experiments/extraction-2026-12-05/native-batch.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native-batch.png",
+      "sha256": "d984c2d6bc2d396ac5310e9f1d3cc6c0b0122ee383116e788a6b207d0fe9a512",
+      "bytes": 299612
     },
     {
-      "path": "simulator/experiments/s7/plots/01-fmcw-waveform.png",
-      "source_path": "simulator/experiments/s7/plots/01-fmcw-waveform.png",
-      "sha256": "8b4ff442011bdc4f9d4f390a277dd794177a9cfb8c4b7becf1dafd86680430a5",
-      "bytes": 168650
+      "path": "simulator/experiments/extraction-2026-12-05/native-detections.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native-detections.png",
+      "sha256": "a3ba79f7187a078c839e3a5c99656a9b1c06a903371a89bbd1f16176ec8d0307",
+      "bytes": 297018
     },
     {
-      "path": "simulator/experiments/s7/plots/01-fmcw-waveform.svg",
-      "source_path": "simulator/experiments/s7/plots/01-fmcw-waveform.svg",
-      "sha256": "cfc0585211d90f56176e2d5bca708894a8f15dfd6c1cda1382195751f8895c01",
-      "bytes": 40878
+      "path": "simulator/experiments/extraction-2026-12-05/native-range-doppler.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native-range-doppler.png",
+      "sha256": "c0d14039677b95fcd1b1daf8f89d59a74d0ae2c809176b53617db7263bfb2606",
+      "bytes": 393790
     },
     {
-      "path": "simulator/experiments/s7/plots/02-beat-signal.png",
-      "source_path": "simulator/experiments/s7/plots/02-beat-signal.png",
-      "sha256": "3c4f47141a8bf0d23abe93cdef196d1ed7222a52e71ed1101a0e0a8e38409c1f",
-      "bytes": 505084
+      "path": "simulator/experiments/extraction-2026-12-05/native-range.png",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native-range.png",
+      "sha256": "452717afaa3a91796a86c518a947f1b6f84d670a0c6fe2c16afdad8c6f8d65c7",
+      "bytes": 431597
     },
     {
-      "path": "simulator/experiments/s7/plots/02-beat-signal.svg",
-      "source_path": "simulator/experiments/s7/plots/02-beat-signal.svg",
-      "sha256": "9559a4c8a59395f9a1e14d48d8f7538312a18578cf9f9404039f3a3ac25d5080",
-      "bytes": 95400
+      "path": "simulator/experiments/extraction-2026-12-05/native.json",
+      "source_path": "simulator/experiments/extraction-2026-12-05/native.json",
+      "sha256": "a4202ee47c7028c5449d0f4099090518844c9eab9b47f643fa75a6b0b58e35f5",
+      "bytes": 5991
     },
     {
-      "path": "simulator/experiments/s7/plots/03-range-fft.png",
-      "source_path": "simulator/experiments/s7/plots/03-range-fft.png",
-      "sha256": "0d9c574281338757a390f343061a3823490174ffcaba8adbe7afbe7883d68438",
-      "bytes": 199236
+      "path": "simulator/experiments/extraction-2026-12-05/paired-audit.json",
+      "source_path": "simulator/experiments/extraction-2026-12-05/paired-audit.json",
+      "sha256": "f129311cca3d61bae843a2c041581391f764ce9a510a1beaa26a578728ec717d",
+      "bytes": 431352
     },
     {
-      "path": "simulator/experiments/s7/plots/03-range-fft.svg",
-      "source_path": "simulator/experiments/s7/plots/03-range-fft.svg",
-      "sha256": "6e80f31fa611dcc9739e3510226efe84abb9f41ab9596e656422f407ca61c35d",
-      "bytes": 56640
+      "path": "simulator/experiments/extraction-2026-12-05/s7.json",
+      "source_path": "simulator/experiments/extraction-2026-12-05/s7.json",
+      "sha256": "1a0d559a0841cc20d73d86b40248ce5a424b2e1fa005286bfe5e0a3466c7b58d",
+      "bytes": 103728
     },
     {
-      "path": "simulator/experiments/s7/plots/04-doppler-spectrum.png",
-      "source_path": "simulator/experiments/s7/plots/04-doppler-spectrum.png",
-      "sha256": "1b27eee1e77964242eb2518301fcedc2dc91feb9a98e32e78eeaf62f7d9ddcc9",
-      "bytes": 139099
-    },
-    {
-      "path": "simulator/experiments/s7/plots/04-doppler-spectrum.svg",
-      "source_path": "simulator/experiments/s7/plots/04-doppler-spectrum.svg",
-      "sha256": "a70b38db3de757faa4966d0c8411411f4d7b0ae98f3718dc1274ee77293a14f7",
-      "bytes": 46509
-    },
-    {
-      "path": "simulator/experiments/s7/plots/05-range-doppler.png",
-      "source_path": "simulator/experiments/s7/plots/05-range-doppler.png",
-      "sha256": "93d09358d0d290e6b148bac374c99641534e4d1bfc1e358eb8e52e6f28164dd6",
-      "bytes": 306887
-    },
-    {
-      "path": "simulator/experiments/s7/plots/05-range-doppler.svg",
-      "source_path": "simulator/experiments/s7/plots/05-range-doppler.svg",
-      "sha256": "6cca8c6afe161e0ba47f4876b6f66a9e24d4f71220a4d162b27b43c078d295d9",
-      "bytes": 273370
-    },
-    {
-      "path": "simulator/experiments/s7/plots/06-cfar-map.png",
-      "source_path": "simulator/experiments/s7/plots/06-cfar-map.png",
-      "sha256": "01193ffd1c65e50e8ca822b91b2b777a1f0ca2bffe2a8ff64fcb3d8c1cc21694",
-      "bytes": 94250
-    },
-    {
-      "path": "simulator/experiments/s7/plots/06-cfar-map.svg",
-      "source_path": "simulator/experiments/s7/plots/06-cfar-map.svg",
-      "sha256": "208b33a0d82884ad844ae6fa963de8a348cc860d1458bd6568ccf1392432d28d",
-      "bytes": 38634
-    },
-    {
-      "path": "simulator/experiments/s7/plots/07-detected-expected-range.png",
-      "source_path": "simulator/experiments/s7/plots/07-detected-expected-range.png",
-      "sha256": "744234aede6f381fd7c78bf98079c6abe50d64acc2b964361f308c1a8601dcd1",
-      "bytes": 101459
-    },
-    {
-      "path": "simulator/experiments/s7/plots/07-detected-expected-range.svg",
-      "source_path": "simulator/experiments/s7/plots/07-detected-expected-range.svg",
-      "sha256": "d09ee3e6f9df54cd0c758cb5cb11d7f335cc44c5ee68f6ccbe5d60382aa04bd1",
-      "bytes": 32217
-    },
-    {
-      "path": "simulator/experiments/s7/plots/08-detected-expected-velocity.png",
-      "source_path": "simulator/experiments/s7/plots/08-detected-expected-velocity.png",
-      "sha256": "820d0686796cc5c11a01ac1b7eea32446eeaed7a43b434492d446851ea98083b",
-      "bytes": 88693
-    },
-    {
-      "path": "simulator/experiments/s7/plots/08-detected-expected-velocity.svg",
-      "source_path": "simulator/experiments/s7/plots/08-detected-expected-velocity.svg",
-      "sha256": "a25f3c36bd56ba27925d4bbe11274db0d51c51d27e269755e216db40b4046b4c",
-      "bytes": 28684
-    },
-    {
-      "path": "simulator/experiments/s7/plots/09-range-error.png",
-      "source_path": "simulator/experiments/s7/plots/09-range-error.png",
-      "sha256": "2dd338d9f0d7c2a380cdb0cbf1057e459d7f452adf56cdecec5aed7f3dbe4fa8",
-      "bytes": 262409
-    },
-    {
-      "path": "simulator/experiments/s7/plots/09-range-error.svg",
-      "source_path": "simulator/experiments/s7/plots/09-range-error.svg",
-      "sha256": "c25a2b3cc00d1395fb836f1aeb1828273f151c2d8a2e5e29ca7d09a37efceac1",
-      "bytes": 81915
-    },
-    {
-      "path": "simulator/experiments/s7/plots/10-velocity-error.png",
-      "source_path": "simulator/experiments/s7/plots/10-velocity-error.png",
-      "sha256": "0c516b017f632805880cb08d4b8de1726bfe4932d8df64f434ed73864e7c5894",
-      "bytes": 262966
-    },
-    {
-      "path": "simulator/experiments/s7/plots/10-velocity-error.svg",
-      "source_path": "simulator/experiments/s7/plots/10-velocity-error.svg",
-      "sha256": "ad4a80a6f42eb77efc52631d3672af004cb27e11c3a5b276b90c64d47486b204",
-      "bytes": 83269
-    },
-    {
-      "path": "simulator/experiments/s7/plots/11-snr-detection.png",
-      "source_path": "simulator/experiments/s7/plots/11-snr-detection.png",
-      "sha256": "92c481408e6e0c49dd62380d61b46e11afac488f725cd84297dcb5a67874967d",
-      "bytes": 248108
-    },
-    {
-      "path": "simulator/experiments/s7/plots/11-snr-detection.svg",
-      "source_path": "simulator/experiments/s7/plots/11-snr-detection.svg",
-      "sha256": "5a9902b1bca468f04e6d708e8220af17796a78508cb1b76260e384c1fd8ca8c7",
-      "bytes": 66480
-    },
-    {
-      "path": "simulator/experiments/s7/plots/12-integration-comparison.png",
-      "source_path": "simulator/experiments/s7/plots/12-integration-comparison.png",
-      "sha256": "0a8bf941ab8961dee3583196b8b60539ca792c9d681c35612bec50921e13a635",
-      "bytes": 246728
-    },
-    {
-      "path": "simulator/experiments/s7/plots/12-integration-comparison.svg",
-      "source_path": "simulator/experiments/s7/plots/12-integration-comparison.svg",
-      "sha256": "6218d1c4a3788225a2cf59528122f7439d682f3caa6f24f9d0d859da1606e962",
-      "bytes": 90870
-    },
-    {
-      "path": "simulator/experiments/s7/verify_artifacts.py",
-      "source_path": "simulator/experiments/s7/verify_artifacts.py",
-      "sha256": "cd2f017f7337496b8a15ea76f1a7800b68ab65ccd84716909cbbaebc8b57faeb",
-      "bytes": 2881
-    },
-    {
-      "path": "examples/custom-scenario.json",
-      "source_path": "docs/checkpoints/simulator-english-release/custom-scenario.json",
-      "sha256": "b9f102421814cb0a7c5e6168069bc578c3c8343bbcd421dd3e5a33ee59692da7",
-      "bytes": 3225
-    },
-    {
-      "path": "examples/final-clean.json",
-      "source_path": "docs/checkpoints/simulator-english-release/final-clean.json",
-      "sha256": "1cde5d08c2f1e45b12b3e7bdcdd4954dc6b46b6c705a3f7ec211d49cbce4f1ee",
-      "bytes": 5235
-    },
-    {
-      "path": "examples/final-low.json",
-      "source_path": "docs/checkpoints/simulator-english-release/final-low.json",
-      "sha256": "323a53073ba640dc6a906bad0d6d8c35b3ecb9ec1d31bc806288878f7b33f42b",
-      "bytes": 6788
-    },
-    {
-      "path": "examples/final-clean-batch.json",
-      "source_path": "docs/checkpoints/simulator-english-release/final-clean-batch.json",
-      "sha256": "ca3005f5fb354a481abb855c1fc74237f97fa4a78b41bd71e367012667c219cb",
-      "bytes": 103116
-    },
-    {
-      "path": "docs/images/figure-5-2.png",
-      "source_path": "docs/checkpoints/simulator-english-release/figure-5-2.png",
-      "sha256": "082a6bff83f59a77a348bb0749bbf6e149a70df972b1efc41222b9f559afa715",
-      "bytes": 364891
-    },
-    {
-      "path": "docs/images/figure-5-3.png",
-      "source_path": "docs/checkpoints/simulator-english-release/figure-5-3.png",
-      "sha256": "ceda7874a78479c148340511cb73352ce4490faa4eaca26fb86dd04c9c755fd9",
-      "bytes": 591009
-    },
-    {
-      "path": "docs/images/figure-5-4.png",
-      "source_path": "docs/checkpoints/simulator-english-release/figure-5-4.png",
-      "sha256": "ba618094e0cf87af5fa9a319fe73eb4bd932a5378498a38b0cf6c2e2acdb0c98",
-      "bytes": 299277
+      "path": "simulator/experiments/extraction-2026-12-05/verification.json",
+      "source_path": "simulator/experiments/extraction-2026-12-05/verification.json",
+      "sha256": "e5f11ec1b2e39b50566fff6ea520aa6c0b08b0a87f8c0b8b96581be91f7c92aa",
+      "bytes": 7599
     }
   ],
-  "scope": "Simulator source and synthetic examples only; project history and hardware/thesis sources excluded",
-  "software_license": "No separate project license assigned by the author",
-  "validation_baseline": {
-    "unit_and_integration_tests_passed": 85,
-    "s7": {
-      "passed": 13,
-      "total": 20,
-      "TP": 24,
-      "FP": 10,
-      "FN": 4,
-      "execution_errors": 0
-    }
+  "public_zip": {
+    "version": "0.1.1",
+    "date": "2026-12-05",
+    "filename": "FMCW-Radar-Simulator-v0.1.1-Windows-x64.zip",
+    "sha256": "3798257d5ad97e3df3496abef29e9379eec3813b36eb1b8b0469b931fdb9b904",
+    "bytes": 4999843,
+    "executable_sha256": {
+      "radar-gui.exe": "fa06e021fa44b75c400cc3c65f53a53edee159f19838f0692f880e42fc1546cd",
+      "radar-run.exe": "99ed307844d1f672481da075e4be8664425a2e5c47290b3e03013e0e8f23bee2"
+    },
+    "accepted_package_entries_unchanged": 15,
+    "addition": "Existing third-party dependency notices, license texts and PUBLICATION.json only",
+    "third_party_lock_packages_unchanged": true
+  },
+  "historical_release_provenance": "docs/releases/v0.1.0/PROVENANCE.json",
+  "analyzer_adaptation": {
+    "path": "simulator/experiments/extraction-2026-12-05/analyze.py",
+    "change": "Use the public v0.1.0 Git tag for baseline hash comparisons; numerical analysis unchanged."
+  },
+  "validation": {
+    "software_tests_passed": 90,
+    "scenarios_passed": 15,
+    "scenarios_total": 20,
+    "TP": 26,
+    "FP": 10,
+    "FN": 2,
+    "execution_errors": 0,
+    "local_clippy": "Not run in original acceptance: component unavailable; public CI installs Clippy."
   }
 }

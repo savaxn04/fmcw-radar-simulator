@@ -45,15 +45,25 @@ pub struct DetectionRun {
     pub detections: Vec<Detection>,
 }
 
-/// Descending-power greedy neighborhood suppression; ties use row then range.
-/// Doppler distance is circular, range distance is linear. No sub-bin fitting.
+/// CFAR/NMS followed by conservative complex Hann two-component verification.
+/// Output coordinates remain FFT bin centers; no truth enters this operation.
 pub fn detect(map: &RangeDopplerMap, config: DetectorConfig) -> Result<DetectionRun, ModelError> {
     let power: Vec<Vec<f64>> = map
         .coefficients
         .iter()
         .map(|row| row.iter().map(|x| x.norm_sqr()).collect())
         .collect();
-    detect_power(map, &power, config, 1)
+    let mut run = detect_power(map, &power, config, 1)?;
+    crate::deblend::refine(
+        map,
+        &mut run,
+        config.minimum_power,
+        (
+            config.suppression.range_radius,
+            config.suppression.doppler_radius,
+        ),
+    );
+    Ok(run)
 }
 
 /// Power-domain entry for integration. `map` supplies axes, never synthetic phase.
@@ -71,6 +81,7 @@ pub fn detect_power(
     }
     let (rows, cols) = map.dimensions();
     if rows == 0
+        || map.range_fft_len / 2 + 1 != cols
         || cols < 3
         || map.coefficients.iter().any(|r| r.len() != cols)
         || map.velocity_axis_m_s.len() != rows
@@ -141,6 +152,7 @@ mod tests {
     #[test]
     fn consolidation_wraps_and_breaks_ties_deterministically() {
         let mut map = RangeDopplerMap {
+            range_fft_len: 28,
             coefficients: vec![vec![Complex::new(0.0, 0.0); 15]; 8],
             range_axis_m: (0..15).map(|x| x as f64).collect(),
             velocity_axis_m_s: (0..8).map(|x| x as f64 - 4.0).collect(),

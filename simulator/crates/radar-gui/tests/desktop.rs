@@ -86,7 +86,7 @@ fn explicit_s7_crop_edits_are_validated_without_silent_contract_changes() {
 }
 
 #[test]
-fn background_batch_progress_export_and_failures_match_preserved_s7_evidence() {
+fn background_batch_keeps_original_requests_and_only_corrects_adjacent_extraction() {
     let mut batch = radar_gui::batch_job::BatchJob::default();
     batch.start(|| {}).unwrap();
     assert!(batch.start(|| {}).is_err());
@@ -104,8 +104,41 @@ fn background_batch_progress_export_and_failures_match_preserved_s7_evidence() {
     let actual: serde_json::Value = serde_json::from_str(batch.json.as_ref().unwrap()).unwrap();
     let preserved: serde_json::Value =
         serde_json::from_str(include_str!("../../../experiments/s7/data/suite.json")).unwrap();
-    assert_eq!(actual, preserved);
-    assert_eq!(batch.report.as_ref().unwrap().aggregate.failed_runs, 7);
+    assert_eq!(actual["engine_version"], env!("CARGO_PKG_VERSION"));
+    for (new, old) in actual["runs"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .zip(preserved["runs"].as_array().unwrap())
+    {
+        let id = new["scenario_id"].as_str().unwrap();
+        if id.contains("adjacent") {
+            for key in ["scenario_id", "noise_seed", "effective_request", "criteria"] {
+                assert_eq!(new[key], old[key], "{id}: {key}");
+            }
+            assert_eq!(new["validation"]["passed"], true);
+            for (key, value) in [
+                ("true_positives", 2),
+                ("false_positives", 0),
+                ("false_negatives", 0),
+            ] {
+                assert_eq!(new["summary"]["metrics"][key], value, "{id}");
+            }
+        } else {
+            assert_eq!(new, old, "{id}");
+        }
+    }
+    let a = &batch.report.as_ref().unwrap().aggregate;
+    assert_eq!(
+        (
+            a.passed_runs,
+            a.true_positives,
+            a.false_positives,
+            a.false_negatives,
+            a.execution_failed_runs
+        ),
+        (15, 26, 10, 2, 0)
+    );
 }
 
 #[test]

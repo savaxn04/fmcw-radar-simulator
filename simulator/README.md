@@ -2,7 +2,7 @@
 
 See the [repository README](../README.md) for the current Windows release, build commands, validation results and citation. The [Ukrainian user guide](USER-GUIDE-uk.md) describes the English application interface.
 
-The active preset is S7: finite triangular ramps, a 175 MHz sweep, and 2500 RAW / 2150 VALID samples per ramp. S2–S6 documents preserve the earlier model development and apply only where explicitly compatible with the current S7 implementation. See [current validation notes](../docs/checkpoints/simulator-s7-validation.md).
+The active preset is S7: finite triangular ramps, a 175 MHz sweep, and 2500 RAW / 2150 VALID samples per ramp. S2–S6 documents preserve the earlier model development and apply only where explicitly compatible with the current S7 implementation. See [current validation notes](../docs/checkpoints/simulator-extraction-20261205.md).
 
 From this directory:
 

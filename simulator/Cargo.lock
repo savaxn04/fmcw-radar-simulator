@@ -1818,7 +1818,7 @@ checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 
 [[package]]
 name = "radar-dsp"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "radar-model",
  "rustfft",
@@ -1827,7 +1827,7 @@ dependencies = [
 
 [[package]]
 name = "radar-gui"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "eframe",
  "egui_plot",
@@ -1841,14 +1841,14 @@ dependencies = [
 
 [[package]]
 name = "radar-model"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "radar-validation"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "radar-dsp",
  "radar-model",

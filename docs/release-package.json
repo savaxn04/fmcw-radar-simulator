@@ -1,12 +1,14 @@
 {
-  "version": "0.1.0",
-  "date": "2026-11-29",
-  "filename": "FMCW-Radar-Simulator-v0.1.0-Windows-x64.zip",
-  "sha256": "ba2cbc7f607a07221ab832f075180b89de5f343a4c4b69de6cc0711db3e54af5",
-  "bytes": 4692218,
-  "executable_sha256": "cf2c47e988ddcf8548051c848a4536c59cb409beacf5138a8395f186e7114179",
-  "accepted_package_contents_unchanged": true,
-  "addition": "Dependency notices and license texts only",
-  "dependency_packages": 159,
-  "notice_files": 299
+  "version": "0.1.1",
+  "date": "2026-12-05",
+  "filename": "FMCW-Radar-Simulator-v0.1.1-Windows-x64.zip",
+  "sha256": "3798257d5ad97e3df3496abef29e9379eec3813b36eb1b8b0469b931fdb9b904",
+  "bytes": 4999843,
+  "executable_sha256": {
+    "radar-gui.exe": "fa06e021fa44b75c400cc3c65f53a53edee159f19838f0692f880e42fc1546cd",
+    "radar-run.exe": "99ed307844d1f672481da075e4be8664425a2e5c47290b3e03013e0e8f23bee2"
+  },
+  "accepted_package_entries_unchanged": 15,
+  "addition": "Existing third-party dependency notices, license texts and PUBLICATION.json only",
+  "third_party_lock_packages_unchanged": true
 }
